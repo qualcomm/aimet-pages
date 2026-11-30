@@ -10,7 +10,7 @@
     <title>Installation &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../../_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=bc31efa2" />
+    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=14a47afc" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
@@ -22,7 +22,7 @@
     <script defer="defer" src="../../_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="../../_static/lumina.js?v=3e122351"></script>
+    <script defer="defer" src="../../_static/lumina.js?v=99e11a7f"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/overview/install/index.html" />
     <link rel="icon" href="../../_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -106,6 +106,7 @@
     
     
     
+    
         <style>
             :root,[data-theme="light"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 65%,#202624);--lumina-accent-light:color-mix(in srgb,#2A2AEA 12%,var(--lumina-bg));}
             [data-theme="dark"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 55%,#e9eeeb);--lumina-accent-light:color-mix(in srgb,#2A2AEA 15%,var(--lumina-bg));}
@@ -153,7 +154,7 @@
                     
                         <a href="../../versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.44.0</a>
+                           title="See other versions">v2.45.0</a>
                     
                 </span>
             
@@ -429,7 +430,7 @@
                         <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
                     </svg>
                 Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                <span class="lumina-sidebar-footer-version">v2.23.0</span>
             </div>
         
     </div>
@@ -573,7 +574,7 @@
                         <a href="https://github.com/r4sky0/sphinx-lumina-theme"
                            target="_blank"
                            rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
                     </div>
                 
             </div>
@@ -765,7 +766,7 @@ aimet-onnx wheels use the CPython stable ABI (<code class="docutils literal notr
 uses a platform-independent <code class="docutils literal notranslate"><span class="pre">py310-none-any</span></code> wheel. Neither needs a Python-version-specific URL.</p>
 <section id="pytorch">
 <h4 id="lumina-search-pytorch">PyTorch<a class="headerlink" href="#pytorch" title="Link to this heading">¶</a></h4>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.44.0/aimet_torch-2.44.0-py310-none-any.whl
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.45.0/aimet_torch-2.45.0-py310-none-any.whl
 </pre></div>
 </div>
 </section>
@@ -775,7 +776,7 @@ uses a platform-independent <code class="docutils literal notranslate"><span cla
 <input checked="checked" id="sd-tab-item-2" name="sd-tab-set-1" type="radio">
 <label aria-controls="sd-tab-item-2-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="linux-x86" for="sd-tab-item-2">
 Linux (x86-64)</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.44.0/aimet_onnx-2.44.0-cp310-abi3-manylinux_2_34_x86_64.whl
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.45.0/aimet_onnx-2.45.0-cp310-abi3-manylinux_2_34_x86_64.whl
 <span class="c1"># Optional: To accelerate quantization with CUDA</span>
 python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>onnxruntime-gpu
 </pre></div>
@@ -784,7 +785,7 @@ python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </s
 <input id="sd-tab-item-3" name="sd-tab-set-1" type="radio">
 <label aria-controls="sd-tab-item-3-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="win-x86" for="sd-tab-item-3">
 Windows (x86-64)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-content">
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.44.0/aimet_onnx-2.44.0-cp310-abi3-win_amd64.whl
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.45.0/aimet_onnx-2.45.0-cp310-abi3-win_amd64.whl
 </pre></div>
 </div>
 <div class="admonition note">
@@ -795,7 +796,7 @@ Windows (x86-64)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-c
 <input id="sd-tab-item-4" name="sd-tab-set-1" type="radio">
 <label aria-controls="sd-tab-item-4-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="win-arm64" for="sd-tab-item-4">
 Windows (ARM64)</label><div class="sd-tab-content docutils" id="sd-tab-item-4-content">
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.44.0/aimet_onnx-2.44.0-cp310-abi3-win_arm64.whl
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.45.0/aimet_onnx-2.45.0-cp310-abi3-win_arm64.whl
 </pre></div>
 </div>
 <div class="admonition note">
@@ -806,7 +807,7 @@ Windows (ARM64)</label><div class="sd-tab-content docutils" id="sd-tab-item-4-co
 <input id="sd-tab-item-5" name="sd-tab-set-1" type="radio">
 <label aria-controls="sd-tab-item-5-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="macos-arm64" for="sd-tab-item-5">
 macOS (ARM64)</label><div class="sd-tab-content docutils" id="sd-tab-item-5-content">
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.44.0/aimet_onnx-2.44.0-cp310-abi3-macosx_15_0_arm64.whl
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>https://github.com/qualcomm/aimet/releases/download/2.45.0/aimet_onnx-2.45.0-cp310-abi3-macosx_15_0_arm64.whl
 </pre></div>
 </div>
 <div class="admonition note">

@@ -10,7 +10,7 @@
     <title>Post Training Quantization &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="../_static/lumina.css?v=bc31efa2" />
+    <link rel="stylesheet" type="text/css" href="../_static/lumina.css?v=14a47afc" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
@@ -22,7 +22,7 @@
     <script defer="defer" src="../_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="../_static/lumina.js?v=3e122351"></script>
+    <script defer="defer" src="../_static/lumina.js?v=99e11a7f"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/techniques/ptq.html" />
     <link rel="icon" href="../_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
@@ -106,6 +106,7 @@
     
     
     
+    
         <style>
             :root,[data-theme="light"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 65%,#202624);--lumina-accent-light:color-mix(in srgb,#2A2AEA 12%,var(--lumina-bg));}
             [data-theme="dark"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 55%,#e9eeeb);--lumina-accent-light:color-mix(in srgb,#2A2AEA 15%,var(--lumina-bg));}
@@ -153,7 +154,7 @@
                     
                         <a href="../versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.44.0</a>
+                           title="See other versions">v2.45.0</a>
                     
                 </span>
             
@@ -429,7 +430,7 @@
                         <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
                     </svg>
                 Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                <span class="lumina-sidebar-footer-version">v2.23.0</span>
             </div>
         
     </div>
@@ -573,7 +574,7 @@
                         <a href="https://github.com/r4sky0/sphinx-lumina-theme"
                            target="_blank"
                            rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
                     </div>
                 
             </div>
@@ -1270,7 +1271,7 @@ Can be { int2, int4, int8, int16, float16, float32, float8e4m3fn, float8e5m2 } o
 <li><p><strong>activation_type</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Union</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">qtype</span></code>]</span>) – quantized type to use for activation tensors.
 Can be { int2, int4, int8, int16, float16, float32, float8e4m3fn, float8e5m2 } or <code class="xref py py-class docutils literal notranslate"><span class="pre">aimet_onnx.qtype</span></code></p></li>
 <li><p><strong>quant_scheme</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Union</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>, <a class="reference internal" href="../apiref/torch/quantsim.html#aimet_torch.common.defs.QuantScheme" title="_aimet_common.defs.QuantScheme"><code class="xref py py-class docutils literal notranslate"><span class="pre">QuantScheme</span></code></a>]</span>) – Quantization scheme to use for calibration.
-Can be { min_max, tf_enhanced } or <code class="xref py py-class docutils literal notranslate"><span class="pre">QuantScheme</span></code></p></li>
+Can be { tf_enhanced, min_max } or <code class="xref py py-class docutils literal notranslate"><span class="pre">QuantScheme</span></code></p></li>
 <li><p><strong>config_file</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>]</span>) – File path or alias of the configuration file.
 Alias can be one of { default, htp_v66, htp_v68, htp_v69, htp_v73, htp_v75, htp_v79, htp_v81, htp_v85, enpu_v6, enpu_v7 } (Default: <cite>“default”</cite>)</p></li>
 <li><p><strong>dummy_input</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code>]]</span>) – Sample input to the model. Only needed for non shape-inferable models with parameterized shapes</p></li>

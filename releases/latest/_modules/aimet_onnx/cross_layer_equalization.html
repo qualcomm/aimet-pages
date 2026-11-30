@@ -9,7 +9,7 @@
     <title>aimet_onnx.cross_layer_equalization &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../../_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=bc31efa2" />
+    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=14a47afc" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
@@ -21,7 +21,7 @@
     <script defer="defer" src="../../_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="../../_static/lumina.js?v=3e122351"></script>
+    <script defer="defer" src="../../_static/lumina.js?v=99e11a7f"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/_modules/aimet_onnx/cross_layer_equalization.html" />
     <link rel="icon" href="../../_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -100,6 +100,7 @@
     
     
     
+    
         <style>
             :root,[data-theme="light"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 65%,#202624);--lumina-accent-light:color-mix(in srgb,#2A2AEA 12%,var(--lumina-bg));}
             [data-theme="dark"]{--lumina-accent:#2A2AEA;--lumina-link:color-mix(in srgb,#2A2AEA 55%,#e9eeeb);--lumina-accent-light:color-mix(in srgb,#2A2AEA 15%,var(--lumina-bg));}
@@ -147,7 +148,7 @@
                     
                         <a href="../../versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.44.0</a>
+                           title="See other versions">v2.45.0</a>
                     
                 </span>
             
@@ -423,7 +424,7 @@
                         <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
                     </svg>
                 Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                <span class="lumina-sidebar-footer-version">v2.23.0</span>
             </div>
         
     </div>
@@ -567,7 +568,7 @@
                         <a href="https://github.com/r4sky0/sphinx-lumina-theme"
                            target="_blank"
                            rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.21.2</span>
+                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
                     </div>
                 
             </div>
@@ -684,6 +685,44 @@
 <span class="n">ScaleFactor</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]]</span>
 <span class="n">cls_supported_layer_types</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Conv"</span><span class="p">,</span> <span class="s2">"ConvTranspose"</span><span class="p">]</span>
 <span class="n">cls_supported_activation_types</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Relu"</span><span class="p">,</span> <span class="s2">"PRelu"</span><span class="p">]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">groups</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Reorder a ConvTranspose weight [I, O/g, *K] into the Conv layout [O, I/g, *K] that</span>
+<span class="sd">    the scaling math works in. A plain transpose of the first two axes is only correct</span>
+<span class="sd">    for groups == 1; a grouped (e.g. depthwise) ConvTranspose has to be swapped per group.</span>
+
+<span class="sd">    :param weight: ConvTranspose weight, at least 3D</span>
+<span class="sd">    :param groups: the node's group attribute</span>
+<span class="sd">    :return: weight in [O, I/g, *K] layout</span>
+<span class="sd">    """</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">groups</span> <span class="ow">or</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="n">in_ch</span><span class="p">,</span> <span class="n">out_per_group</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">[:</span><span class="mi">2</span><span class="p">]</span>
+    <span class="n">kernel</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">2</span><span class="p">:]</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">weight</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">in_ch</span> <span class="o">//</span> <span class="n">g</span><span class="p">,</span> <span class="n">out_per_group</span><span class="p">,</span> <span class="o">*</span><span class="n">kernel</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">weight</span><span class="o">.</span><span class="n">ndim</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+        <span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">g</span> <span class="o">*</span> <span class="n">out_per_group</span><span class="p">,</span> <span class="n">in_ch</span> <span class="o">//</span> <span class="n">g</span><span class="p">,</span> <span class="o">*</span><span class="n">kernel</span><span class="p">)</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">weight</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">groups</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Inverse of _convtranspose_to_oihw: [O, I/g, *K] back to the ConvTranspose layout [I, O/g, *K].</span>
+
+<span class="sd">    :param weight: weight in [O, I/g, *K] layout</span>
+<span class="sd">    :param groups: the node's group attribute</span>
+<span class="sd">    :return: weight in [I, O/g, *K] layout</span>
+<span class="sd">    """</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">groups</span> <span class="ow">or</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="n">out_ch</span><span class="p">,</span> <span class="n">in_per_group</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">[:</span><span class="mi">2</span><span class="p">]</span>
+    <span class="n">kernel</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">2</span><span class="p">:]</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">weight</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">out_ch</span> <span class="o">//</span> <span class="n">g</span><span class="p">,</span> <span class="n">in_per_group</span><span class="p">,</span> <span class="o">*</span><span class="n">kernel</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">weight</span><span class="o">.</span><span class="n">ndim</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+        <span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">g</span> <span class="o">*</span> <span class="n">in_per_group</span><span class="p">,</span> <span class="n">out_ch</span> <span class="o">//</span> <span class="n">g</span><span class="p">,</span> <span class="o">*</span><span class="n">kernel</span><span class="p">)</span>
+    <span class="p">)</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">get_ordered_list_of_conv_modules</span><span class="p">(</span><span class="n">list_of_starting_ops</span><span class="p">:</span> <span class="n">List</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">:</span>
@@ -846,13 +885,13 @@
         <span class="k">while</span> <span class="n">weight_2_np</span><span class="o">.</span><span class="n">ndim</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">:</span>
             <span class="n">weight_2_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">expand_dims</span><span class="p">(</span><span class="n">weight_2_np</span><span class="p">,</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
 
-        <span class="c1"># Transpose weights from [I, O, H, W] to [O, I, H, W]</span>
+        <span class="c1"># Reorder ConvTranspose weights from [I, O/g, H, W] to [O, I/g, H, W]</span>
         <span class="k">if</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_0_np</span> <span class="o">=</span> <span class="n">weight_0_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_0_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">weight_0_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_0_np</span><span class="p">,</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_1_np</span> <span class="o">=</span> <span class="n">weight_1_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_1_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">weight_1_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_1_np</span><span class="p">,</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_2</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_2_np</span> <span class="o">=</span> <span class="n">weight_2_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_2_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">weight_2_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_2_np</span><span class="p">,</span> <span class="n">conv_2</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
 
         <span class="c1"># compute scaling factors and folded parameters.</span>
         <span class="n">s_12</span><span class="p">,</span> <span class="n">s_23</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">compute_scaling_params_for_depthwise_conv</span><span class="p">(</span>
@@ -864,13 +903,13 @@
             <span class="p">)</span>
         <span class="p">)</span>
 
-        <span class="c1"># Transpose weights from [O, I, H, W] back to [I, O, H, W]</span>
+        <span class="c1"># Reorder weights from [O, I/g, H, W] back to ConvTranspose [I, O/g, H, W]</span>
         <span class="k">if</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">_weight_0_np</span><span class="p">,</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">_weight_1_np</span><span class="p">,</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_2</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">_weight_2_np</span> <span class="o">=</span> <span class="n">_weight_2_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">_weight_2_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">_weight_2_np</span> <span class="o">=</span> <span class="n">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">_weight_2_np</span><span class="p">,</span> <span class="n">conv_2</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
 
         <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">_tensor_np_dtype</span><span class="p">(</span><span class="n">weight_0</span><span class="p">))</span>
         <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">_tensor_np_dtype</span><span class="p">(</span><span class="n">weight_1</span><span class="p">))</span>
@@ -910,11 +949,11 @@
         <span class="k">while</span> <span class="n">weight_1_np</span><span class="o">.</span><span class="n">ndim</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">:</span>
             <span class="n">weight_1_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">expand_dims</span><span class="p">(</span><span class="n">weight_1_np</span><span class="p">,</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
 
-        <span class="c1"># Transpose weights from [I, O, H, W] to [O, I, H, W]</span>
+        <span class="c1"># Reorder ConvTranspose weights from [I, O/g, H, W] to [O, I/g, H, W]</span>
         <span class="k">if</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_0_np</span> <span class="o">=</span> <span class="n">weight_0_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_0_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">weight_0_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_0_np</span><span class="p">,</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_1_np</span> <span class="o">=</span> <span class="n">weight_1_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_1_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">weight_1_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_1_np</span><span class="p">,</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
 
         <span class="c1"># compute scaling factors and folded parameters.</span>
         <span class="n">scale_factor</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">compute_scaling_params_for_conv</span><span class="p">(</span><span class="n">weight_0_np</span><span class="p">,</span> <span class="n">weight_1_np</span><span class="p">)</span>
@@ -922,11 +961,11 @@
             <span class="n">weight_0_np</span><span class="p">,</span> <span class="n">weight_1_np</span><span class="p">,</span> <span class="n">bias_0_np</span><span class="p">,</span> <span class="n">scale_factor</span>
         <span class="p">)</span>
 
-        <span class="c1"># Transpose weights from [O, I, H, W] back to [I, O, H, W]</span>
+        <span class="c1"># Reorder weights from [O, I/g, H, W] back to ConvTranspose [I, O/g, H, W]</span>
         <span class="k">if</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">_weight_0_np</span><span class="p">,</span> <span class="n">conv_0</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">))</span>
+            <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_oihw_to_convtranspose</span><span class="p">(</span><span class="n">_weight_1_np</span><span class="p">,</span> <span class="n">conv_1</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
 
         <span class="n">_weight_0_np</span> <span class="o">=</span> <span class="n">_weight_0_np</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">_tensor_np_dtype</span><span class="p">(</span><span class="n">weight_0</span><span class="p">))</span>
         <span class="n">_weight_1_np</span> <span class="o">=</span> <span class="n">_weight_1_np</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">_tensor_np_dtype</span><span class="p">(</span><span class="n">weight_1</span><span class="p">))</span>
@@ -1050,11 +1089,9 @@
         <span class="k">while</span> <span class="n">weight_curr_np</span><span class="o">.</span><span class="n">ndim</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">:</span>
             <span class="n">weight_curr_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">expand_dims</span><span class="p">(</span><span class="n">weight_curr_np</span><span class="p">,</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
 
-        <span class="c1"># Transpose weights from [I, O, H, W] to [O, I, H, W]</span>
+        <span class="c1"># Reorder ConvTranspose weights from [I, O/g, H, W] to [O, I/g, H, W]</span>
         <span class="k">if</span> <span class="n">curr</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"ConvTranspose"</span><span class="p">:</span>
-            <span class="n">weight_curr_np</span> <span class="o">=</span> <span class="n">weight_curr_np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span>
-                <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">*</span><span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">weight_curr_np</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
-            <span class="p">)</span>
+            <span class="n">weight_curr_np</span> <span class="o">=</span> <span class="n">_convtranspose_to_oihw</span><span class="p">(</span><span class="n">weight_curr_np</span><span class="p">,</span> <span class="n">curr</span><span class="o">.</span><span class="n">groups</span><span class="p">)</span>
 
         <span class="n">activation_is_relu</span> <span class="o">=</span> <span class="n">cls_pair_info</span><span class="o">.</span><span class="n">relu_activation_between_layers</span>
 
