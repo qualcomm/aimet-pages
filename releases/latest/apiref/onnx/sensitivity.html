@@ -10,11 +10,11 @@
     <title>aimet_onnx.analysis.sensitivity &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../../_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=14a47afc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/lumina.css?v=78806935" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../../_static/aimet-lumina.css?v=b1a32206" />
+    <link rel="stylesheet" type="text/css" href="../../_static/aimet-lumina.css?v=7b4292eb" />
     <script defer="defer" src="../../_static/documentation_options.js?v=5929fcd5"></script>
     <script defer="defer" src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script defer="defer" src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
@@ -22,7 +22,7 @@
     <script defer="defer" src="../../_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="../../_static/lumina.js?v=99e11a7f"></script>
+    <script defer="defer" src="../../_static/lumina.js?v=e2131e30"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/apiref/onnx/sensitivity.html" />
     <link rel="icon" href="../../_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -148,7 +148,7 @@
                     
                         <a href="../../versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.45.0</a>
+                           title="See other versions">v2.46.0</a>
                     
                 </span>
             
@@ -313,50 +313,91 @@
             <nav class="lumina-sidebar-nav"
                  aria-label="Main navigation"
                  x-data="sidebarNav()">
-                <ul>
-<li class="toctree-l1"><a class="reference internal" href="../../overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../overview/install/index.html">Install</a></li>
+                <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="../../techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -365,68 +406,50 @@
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
             </nav>
         
+
         
-            <div class="lumina-sidebar-footer">
-                Built with
-                <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                   target="_blank"
-                   rel="noopener">
-                    <svg class="lumina-sidebar-footer-icon"
-                         viewBox="0 0 32 32"
-                         fill="none"
-                         aria-hidden="true">
-                        <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
-                        <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
-                        <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
-                    </svg>
-                Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.23.0</span>
-            </div>
-        
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
     </div>
     
     <template x-teleport="body">
@@ -467,50 +490,91 @@
                     <nav class="lumina-sidebar-nav"
                          aria-label="Main navigation"
                          x-data="sidebarNav()">
-                        <ul>
-<li class="toctree-l1"><a class="reference internal" href="../../overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../overview/install/index.html">Install</a></li>
+                        <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="../../techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -519,58 +583,50 @@
 <li class="toctree-l3"><a class="reference internal" href="../../techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
                     </nav>
                 
+
                 
-                    <div class="lumina-sidebar-footer">
-                        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                           target="_blank"
-                           rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
-                    </div>
-                
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
             </div>
         </div>
     </template>
@@ -955,23 +1011,29 @@ name stands for, e.g. the quantizer tensor names behind a node name (see
 
                 </div>
             </article>
-            
+            <div data-pagefind-ignore>
 
-                <div data-pagefind-ignore>
-
-                    <footer class="mt-10 border-t border-lumina-border pt-6">
-    
-    
-    
-    
-    
-    
-</footer>
-
-                </div>
+                
 
 
-            
+
+    <footer class="lumina-page-footer">
+        
+        
+            <div class="lumina-page-meta">
+                
+                
+                    <p class="lumina-page-meta-copyright">
+                        © Qualcomm Technologies, Inc. and/or its subsidiaries
+                    </p>
+                
+                
+            </div>
+        
+    </footer>
+
+
+            </div>
         </main>
         
             <aside id="lumina-toc">

@@ -10,11 +10,11 @@
     <title>Release notes &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="_static/lumina.css?v=14a47afc" />
+    <link rel="stylesheet" type="text/css" href="_static/lumina.css?v=78806935" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/aimet-lumina.css?v=b1a32206" />
+    <link rel="stylesheet" type="text/css" href="_static/aimet-lumina.css?v=7b4292eb" />
     <script defer="defer" src="_static/documentation_options.js?v=5929fcd5"></script>
     <script defer="defer" src="_static/doctools.js?v=fd6eb6e6"></script>
     <script defer="defer" src="_static/sphinx_highlight.js?v=6ffebe34"></script>
@@ -22,13 +22,13 @@
     <script defer="defer" src="_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="_static/lumina.js?v=99e11a7f"></script>
+    <script defer="defer" src="_static/lumina.js?v=e2131e30"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html" />
     <link rel="icon" href="_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="External resources" href="external/index.html" />
-    <link rel="prev" title="AIMET API" href="apiref/index.html" />
+    <link rel="next" title="Glossary" href="glossary.html" />
+    <link rel="prev" title="PyTorch model guidelines" href="specs/torch_model_guidelines.html" />
 
     
         <meta data-pagefind-filter="section[content]"
@@ -38,12 +38,12 @@
     
     
         
-        <meta name="description" content="Support AdaScale and analyze_llm_topology for Qwen3-MoE and Qwen3.5-MoE models (f49cc8e)">
+        <meta name="description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
         
         <meta name="theme-color" content="#2A2AEA">
         <meta property="og:title" content="Release notes">
         
-            <meta property="og:description" content="Support AdaScale and analyze_llm_topology for Qwen3-MoE and Qwen3.5-MoE models (f49cc8e)">
+            <meta property="og:description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
         
         <meta property="og:url" content="https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html">
         <meta property="og:type" content="article">
@@ -53,7 +53,7 @@
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="Release notes">
         
-            <meta name="twitter:description" content="Support AdaScale and analyze_llm_topology for Qwen3-MoE and Qwen3.5-MoE models (f49cc8e)">
+            <meta name="twitter:description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
         
         
         
@@ -61,7 +61,7 @@
             <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Model Efficiency Toolkit", "item": "https://qualcomm.github.io/aimet-pages/releases/latest/"}, {"@type": "ListItem", "position": 2, "name": "Release notes", "item": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}]}</script>
         
         
-            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Release notes", "author": {"@type": "Person", "name": "Qualcomm Technologies, Inc. and/or its subsidiaries"}, "publisher": {"@type": "Organization", "name": "AI Model Efficiency Toolkit"}, "description": "Support AdaScale and analyze_llm_topology for Qwen3-MoE and Qwen3.5-MoE models (f49cc8e)", "url": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html", "mainEntityOfPage": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}</script>
+            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Release notes", "author": {"@type": "Person", "name": "Qualcomm Technologies, Inc. and/or its subsidiaries"}, "publisher": {"@type": "Organization", "name": "AI Model Efficiency Toolkit"}, "description": "Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…", "url": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html", "mainEntityOfPage": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}</script>
         
         
     
@@ -115,7 +115,7 @@
     
 
 
-  </head><body>
+  </head><body data-aimet-section="release">
 
 
 
@@ -151,7 +151,7 @@
                     
                         <a href="versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.45.0</a>
+                           title="See other versions">v2.46.0</a>
                     
                 </span>
             
@@ -316,50 +316,91 @@
             <nav class="lumina-sidebar-nav"
                  aria-label="Main navigation"
                  x-data="sidebarNav()">
-                <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="overview/install/index.html">Install</a></li>
+                <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -368,68 +409,50 @@
 <li class="toctree-l3"><a class="reference internal" href="techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
             </nav>
         
+
         
-            <div class="lumina-sidebar-footer">
-                Built with
-                <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                   target="_blank"
-                   rel="noopener">
-                    <svg class="lumina-sidebar-footer-icon"
-                         viewBox="0 0 32 32"
-                         fill="none"
-                         aria-hidden="true">
-                        <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
-                        <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
-                        <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
-                    </svg>
-                Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.23.0</span>
-            </div>
-        
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
     </div>
     
     <template x-teleport="body">
@@ -470,50 +493,91 @@
                     <nav class="lumina-sidebar-nav"
                          aria-label="Main navigation"
                          x-data="sidebarNav()">
-                        <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="overview/install/index.html">Install</a></li>
+                        <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -522,58 +586,50 @@
 <li class="toctree-l3"><a class="reference internal" href="techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
                     </nav>
                 
+
                 
-                    <div class="lumina-sidebar-footer">
-                        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                           target="_blank"
-                           rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
-                    </div>
-                
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
             </div>
         </div>
     </template>
@@ -631,82 +687,83 @@
                     <nav aria-label="Page outline">
                         <ul>
 <li><a class="reference internal" href="#">Release notes</a><ul>
-<li><a class="reference internal" href="#id1">2.<wbr>45.<wbr>0</a></li>
-<li><a class="reference internal" href="#id2">2.<wbr>44.<wbr>0</a></li>
-<li><a class="reference internal" href="#id4">2.<wbr>43.<wbr>0</a></li>
-<li><a class="reference internal" href="#id6">2.<wbr>42.<wbr>0</a></li>
-<li><a class="reference internal" href="#id7">2.<wbr>41.<wbr>0</a></li>
-<li><a class="reference internal" href="#id9">2.<wbr>40.<wbr>0</a></li>
-<li><a class="reference internal" href="#id11">2.<wbr>39.<wbr>0</a></li>
-<li><a class="reference internal" href="#id12">2.<wbr>38.<wbr>0</a></li>
-<li><a class="reference internal" href="#id13">2.<wbr>37.<wbr>0</a></li>
-<li><a class="reference internal" href="#id15">2.<wbr>36.<wbr>0</a></li>
-<li><a class="reference internal" href="#id18">2.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id19">2.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id21">2.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id24">2.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id25">2.<wbr>32.<wbr>1</a></li>
-<li><a class="reference internal" href="#id26">2.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id27">2.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id28">2.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id29">2.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id31">2.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id32">2.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id35">2.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id37">2.<wbr>25.<wbr>1</a></li>
-<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id41">2.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id42">2.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id44">2.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id45">2.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id46">2.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id50">2.<wbr>19.<wbr>0</a></li>
-<li><a class="reference internal" href="#id51">2.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id52">2.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id53">2.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id54">2.<wbr>15.<wbr>0</a></li>
-<li><a class="reference internal" href="#id56">2.<wbr>14.<wbr>0</a></li>
-<li><a class="reference internal" href="#id58">2.<wbr>13.<wbr>0</a></li>
-<li><a class="reference internal" href="#id59">2.<wbr>12.<wbr>0</a></li>
-<li><a class="reference internal" href="#id60">2.<wbr>11.<wbr>0</a></li>
-<li><a class="reference internal" href="#id62">2.<wbr>10.<wbr>0</a></li>
-<li><a class="reference internal" href="#id63">2.<wbr>9.<wbr>0</a></li>
-<li><a class="reference internal" href="#id65">2.<wbr>8.<wbr>0</a></li>
-<li><a class="reference internal" href="#id69">2.<wbr>7.<wbr>0</a></li>
-<li><a class="reference internal" href="#id70">2.<wbr>6.<wbr>0</a></li>
-<li><a class="reference internal" href="#id71">2.<wbr>5.<wbr>0</a></li>
-<li><a class="reference internal" href="#id72">2.<wbr>4.<wbr>0</a></li>
-<li><a class="reference internal" href="#id73">2.<wbr>3.<wbr>0</a></li>
-<li><a class="reference internal" href="#id74">2.<wbr>2.<wbr>0</a></li>
-<li><a class="reference internal" href="#id75">2.<wbr>1.<wbr>0</a></li>
-<li><a class="reference internal" href="#id76">2.<wbr>0.<wbr>0</a></li>
-<li><a class="reference internal" href="#id77">1.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id78">1.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id79">1.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id80">1.<wbr>33.<wbr>5</a></li>
-<li><a class="reference internal" href="#id81">1.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id82">1.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id83">1.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id84">1.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id85">1.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id86">1.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id87">1.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id88">1.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id89">1.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id90">1.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id91">1.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id92">1.<wbr>22.<wbr>2</a></li>
-<li><a class="reference internal" href="#id93">1.<wbr>22.<wbr>1</a></li>
-<li><a class="reference internal" href="#id94">1.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id95">1.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id96">1.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id97">1.<wbr>19.<wbr>1</a></li>
-<li><a class="reference internal" href="#id98">1.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id99">1.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id100">1.<wbr>16.<wbr>2</a></li>
-<li><a class="reference internal" href="#id101">1.<wbr>16.<wbr>1</a></li>
-<li><a class="reference internal" href="#id102">1.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id103">1.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id1">2.<wbr>46.<wbr>0</a></li>
+<li><a class="reference internal" href="#id3">2.<wbr>45.<wbr>0</a></li>
+<li><a class="reference internal" href="#id4">2.<wbr>44.<wbr>0</a></li>
+<li><a class="reference internal" href="#id6">2.<wbr>43.<wbr>0</a></li>
+<li><a class="reference internal" href="#id8">2.<wbr>42.<wbr>0</a></li>
+<li><a class="reference internal" href="#id9">2.<wbr>41.<wbr>0</a></li>
+<li><a class="reference internal" href="#id11">2.<wbr>40.<wbr>0</a></li>
+<li><a class="reference internal" href="#id13">2.<wbr>39.<wbr>0</a></li>
+<li><a class="reference internal" href="#id14">2.<wbr>38.<wbr>0</a></li>
+<li><a class="reference internal" href="#id16">2.<wbr>37.<wbr>0</a></li>
+<li><a class="reference internal" href="#id18">2.<wbr>36.<wbr>0</a></li>
+<li><a class="reference internal" href="#id21">2.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id22">2.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id24">2.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id27">2.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id28">2.<wbr>32.<wbr>1</a></li>
+<li><a class="reference internal" href="#id29">2.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id30">2.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id31">2.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id32">2.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id34">2.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id35">2.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id38">2.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>1</a></li>
+<li><a class="reference internal" href="#id43">2.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id44">2.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id45">2.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id47">2.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id48">2.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id49">2.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id53">2.<wbr>19.<wbr>0</a></li>
+<li><a class="reference internal" href="#id54">2.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id55">2.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id56">2.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id57">2.<wbr>15.<wbr>0</a></li>
+<li><a class="reference internal" href="#id59">2.<wbr>14.<wbr>0</a></li>
+<li><a class="reference internal" href="#id61">2.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id62">2.<wbr>12.<wbr>0</a></li>
+<li><a class="reference internal" href="#id63">2.<wbr>11.<wbr>0</a></li>
+<li><a class="reference internal" href="#id65">2.<wbr>10.<wbr>0</a></li>
+<li><a class="reference internal" href="#id66">2.<wbr>9.<wbr>0</a></li>
+<li><a class="reference internal" href="#id68">2.<wbr>8.<wbr>0</a></li>
+<li><a class="reference internal" href="#id72">2.<wbr>7.<wbr>0</a></li>
+<li><a class="reference internal" href="#id73">2.<wbr>6.<wbr>0</a></li>
+<li><a class="reference internal" href="#id74">2.<wbr>5.<wbr>0</a></li>
+<li><a class="reference internal" href="#id75">2.<wbr>4.<wbr>0</a></li>
+<li><a class="reference internal" href="#id76">2.<wbr>3.<wbr>0</a></li>
+<li><a class="reference internal" href="#id77">2.<wbr>2.<wbr>0</a></li>
+<li><a class="reference internal" href="#id78">2.<wbr>1.<wbr>0</a></li>
+<li><a class="reference internal" href="#id79">2.<wbr>0.<wbr>0</a></li>
+<li><a class="reference internal" href="#id80">1.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id81">1.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id82">1.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id83">1.<wbr>33.<wbr>5</a></li>
+<li><a class="reference internal" href="#id84">1.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id85">1.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id86">1.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id87">1.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id88">1.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id89">1.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id90">1.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id91">1.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id92">1.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id93">1.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id94">1.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id95">1.<wbr>22.<wbr>2</a></li>
+<li><a class="reference internal" href="#id96">1.<wbr>22.<wbr>1</a></li>
+<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id98">1.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id99">1.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id100">1.<wbr>19.<wbr>1</a></li>
+<li><a class="reference internal" href="#id101">1.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id102">1.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id103">1.<wbr>16.<wbr>2</a></li>
+<li><a class="reference internal" href="#id104">1.<wbr>16.<wbr>1</a></li>
+<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id106">1.<wbr>13.<wbr>0</a></li>
 </ul>
 </li>
 </ul>
@@ -723,7 +780,66 @@
     <section id="release-notes">
 <span id="rn-index"></span><h1 id="lumina-search-release-notes">Release notes<a class="headerlink" href="#release-notes" title="Link to this heading">¶</a></h1>
 <section id="id1">
-<h2 id="lumina-search-id1">2.45.0<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+<h2 id="lumina-search-id1">2.46.0<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><dl class="simple">
+<dt>New Features</dt><dd><ul>
+<li><dl class="simple">
+<dt>ONNX</dt><dd><ul>
+<li><p>Add MXFP4 and NVFP4 support: <code class="docutils literal notranslate"><span class="pre">float4e2m1</span></code> (FP4) qtype, MXFP4 blockwise encodings, and <code class="docutils literal notranslate"><span class="pre">set_mxfp4_int8_for_params</span></code> / <code class="docutils literal notranslate"><span class="pre">set_nvfp4_int8_for_params</span></code> to produce MXFP4-INT8 / NVFP4-INT8 weights, which are exported to QDQ. Loading MXFP4/NVFP4 encodings into a sim now raises a clear error (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/a66f2bdba8b20e8b3b2d4cc81d02e95be302eb0e">a66f2bd</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/0e72eba46ae72838e9145d452c160b28266fa9fb">0e72eba</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/ee78394b74c5e5213e4902b78adac7b63051b120">ee78394</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/fbb95ff2464e29c5d785426bb59d58174c01d0f1">fbb95ff</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/59f5ab9111dd4ce350c34e39e54cd96134ca5719">59f5ab9</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/ade9ae92595d5ade5090e6a9dc05befee447da18">ade9ae9</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/248a97b43c11b60819d1c2f82d5a29ee52fa0195">248a97b</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/a76d1c2330de975f4e2828b98c15d8630d6c0fb7">a76d1c2</a>)</p></li>
+<li><p>Add a <code class="docutils literal notranslate"><span class="pre">&quot;mse-hessian&quot;</span></code> loss option to <code class="docutils literal notranslate"><span class="pre">SequentialMse</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/4af0fe4daac2591cc5f695fba4bcf02bb84993f0">4af0fe4</a>)</p></li>
+<li><p>Export version 2.1.0 encodings from <code class="docutils literal notranslate"><span class="pre">QuantizationSimModel</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/a0feeaccda6c67c34bc477d28c2b2297e8a1d304">a0feeac</a>)</p></li>
+<li><p>Allow strict reload of a sim’s own 2.0.0 export with <code class="docutils literal notranslate"><span class="pre">load_encodings</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/5beb9a9c87f09956619676c344edd21387b031fe">5beb9a9</a>)</p></li>
+<li><p>Support hyper-connection decoders (e.g. Qwen4) in <code class="docutils literal notranslate"><span class="pre">analyze_llm_topology</span></code> and tie linear-attention state quantizers in <code class="docutils literal notranslate"><span class="pre">configure_llm</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/444efea00e9eb2447d7f4e6fe720a50741d48d06">444efea</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/4b723ae139181d049efc46ac4a70f280c2dd959a">4b723ae</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Bug fixes and Improvements</dt><dd><ul>
+<li><dl class="simple">
+<dt>ONNX</dt><dd><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">QuantizationSimModel</span></code> is now built on <code class="docutils literal notranslate"><span class="pre">onnx_ir</span></code> and its ORT session is created without copying the model, which speeds up sim creation and lowers memory usage (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/26b0ac208a05c50090b9bf3ef4621c1921676fb8">26b0ac2</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/8c6643e5f37eb7a211661347d7c125bc0a5b6227">8c6643e</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/a096f7fc98a5afdfbd1548cd38d61b99c2a0975d">a096f7f</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/515cafb8e9aa9d8dce83d08972f58d051f56f953">515cafb</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/59fc692214bbfea185eccff7c5cf5541977ec707">59fc692</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/fdbae4fa7200549ffee0cdd54320aa285424c8eb">fdbae4f</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/084bc36b31f6b0760598e42f387064ef61a63d89">084bc36</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/3c845d524b7a9726a8ce9e34a8c579990c1ba185">3c845d5</a>)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">aimet-onnx</span></code> no longer depends on ONNX Runtime, so it can’t overwrite an installed <code class="docutils literal notranslate"><span class="pre">onnxruntime-gpu</span></code>. Install <code class="docutils literal notranslate"><span class="pre">aimet-onnx[cpu]</span></code> or <code class="docutils literal notranslate"><span class="pre">aimet-onnx[gpu]</span></code>, or bring your own build; importing <code class="docutils literal notranslate"><span class="pre">aimet_onnx</span></code> without ONNX Runtime now raises an error naming both extras (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/32d80d9168d6ae81766c39e5c3f9c19e8bdd42da">32d80d9</a>)</p></li>
+<li><p>Skip ambiguous input encodings of multi-op layers and preserve graph order when exporting input encodings (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/4f10df3ff88c46329f93963b371d92e9a0b5ee37">4f10df3</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/1f38f4f255ddd226cb14a69a7a200192ab0290c1">1f38f4f</a>)</p></li>
+<li><p>Quantize top-level parameters inside the <code class="docutils literal notranslate"><span class="pre">If</span></code> branch that reads them (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/a4a414845aadd7f44a544d4b79a2bfdd35fec633">a4a4148</a>)</p></li>
+<li><p>Raise a clear error when SpinQuant R1 is applied to an <code class="docutils literal notranslate"><span class="pre">lm_head</span></code> tied to <code class="docutils literal notranslate"><span class="pre">embed_tokens</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/2f79600a1c394edc483b0d352300cda2d4beef5e">2f79600</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Torch</dt><dd><ul>
+<li><p>Raise a clear error when loading 2.0.0 encodings into an <code class="docutils literal notranslate"><span class="pre">aimet_torch</span></code> sim (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/82ceee2feca29eea309ab8318943bc79747c4d71">82ceee2</a>)</p></li>
+<li><p>Disable parameter quantization of <code class="docutils literal notranslate"><span class="pre">LayerNorm</span></code> and <code class="docutils literal notranslate"><span class="pre">RMSNorm</span></code> in the LPAI backend configs (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/e59d8c71817bf996d4a59ef75305a9af98fbf03a">e59d8c7</a>)</p></li>
+<li><p>Fix mixed-attention block sampling in <code class="docutils literal notranslate"><span class="pre">BlockwiseSampler</span></code> (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/a4a37b91f5be7b6f7a6511e6aedbfc9f88342279">a4a37b9</a>)</p></li>
+<li><p>Fix quadratic memory growth in <code class="docutils literal notranslate"><span class="pre">aimet_torch.onnx.export</span></code> for models with many <code class="docutils literal notranslate"><span class="pre">Linear</span></code> layers (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/d7ad77275d4192c7d8e6b261f2402414c3955757">d7ad772</a>)</p></li>
+<li><p>Make <code class="docutils literal notranslate"><span class="pre">fix_node_name_pass</span></code> a no-op for TorchScript exports (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/357070e53ca7035588201231f21139c8e2f2b3ad">357070e</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Common</dt><dd><ul>
+<li><p>Restructure docs into guided non-GenAI and GenAI paths, and add MXFP4/NVFP4 API reference pages (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/9707100fd86bf10fb453a0db6c578fc9ea9ff0f8">9707100</a>)</p></li>
+<li><p>Bump GenAI Lab to transformers 5.27 (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/9300c4f4d95317578bdf18cbf5e7bc68339ad7c1">9300c4f</a>)</p></li>
+<li><p>Improve GenAI Lab generation, ONNX evaluation and export memory/time behavior (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/f6b0ca87f47bfc2e58a0fcd58fdcba4d2824f9a9">f6b0ca8</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/365fc5e869f1dc5fc16d77dcfa6f9bd16eb37ffb">365fc5e</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/b46d75dae83590d1d5ef0444205d622e02624102">b46d75d</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/2d2cac5873b9347465411a7e903454d715c48be3">2d2cac5</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</section>
+<section id="id3">
+<h2 id="lumina-search-id3">2.45.0<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -806,8 +922,8 @@
 </li>
 </ul>
 </section>
-<section id="id2">
-<h2 id="lumina-search-id2">2.44.0<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+<section id="id4">
+<h2 id="lumina-search-id4">2.44.0<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -888,8 +1004,8 @@
 </li>
 </ul>
 </section>
-<section id="id4">
-<h2 id="lumina-search-id4">2.43.0<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+<section id="id6">
+<h2 id="lumina-search-id6">2.43.0<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -942,8 +1058,8 @@
 </li>
 </ul>
 </section>
-<section id="id6">
-<h2 id="lumina-search-id6">2.42.0<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
+<section id="id8">
+<h2 id="lumina-search-id8">2.42.0<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1037,8 +1153,8 @@
 </li>
 </ul>
 </section>
-<section id="id7">
-<h2 id="lumina-search-id7">2.41.0<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
+<section id="id9">
+<h2 id="lumina-search-id9">2.41.0<a class="headerlink" href="#id9" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1073,8 +1189,8 @@
 </li>
 </ul>
 </section>
-<section id="id9">
-<h2 id="lumina-search-id9">2.40.0<a class="headerlink" href="#id9" title="Link to this heading">¶</a></h2>
+<section id="id11">
+<h2 id="lumina-search-id11">2.40.0<a class="headerlink" href="#id11" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1135,8 +1251,8 @@
 </li>
 </ul>
 </section>
-<section id="id11">
-<h2 id="lumina-search-id11">2.39.0<a class="headerlink" href="#id11" title="Link to this heading">¶</a></h2>
+<section id="id13">
+<h2 id="lumina-search-id13">2.39.0<a class="headerlink" href="#id13" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1195,8 +1311,8 @@
 </li>
 </ul>
 </section>
-<section id="id12">
-<h2 id="lumina-search-id12">2.38.0<a class="headerlink" href="#id12" title="Link to this heading">¶</a></h2>
+<section id="id14">
+<h2 id="lumina-search-id14">2.38.0<a class="headerlink" href="#id14" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1262,8 +1378,8 @@
 </li>
 </ul>
 </section>
-<section id="id13">
-<h2 id="lumina-search-id13">2.37.0<a class="headerlink" href="#id13" title="Link to this heading">¶</a></h2>
+<section id="id16">
+<h2 id="lumina-search-id16">2.37.0<a class="headerlink" href="#id16" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1318,8 +1434,8 @@
 </li>
 </ul>
 </section>
-<section id="id15">
-<h2 id="lumina-search-id15">2.36.0<a class="headerlink" href="#id15" title="Link to this heading">¶</a></h2>
+<section id="id18">
+<h2 id="lumina-search-id18">2.36.0<a class="headerlink" href="#id18" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1385,8 +1501,8 @@
 </li>
 </ul>
 </section>
-<section id="id18">
-<h2 id="lumina-search-id18">2.35.1<a class="headerlink" href="#id18" title="Link to this heading">¶</a></h2>
+<section id="id21">
+<h2 id="lumina-search-id21">2.35.1<a class="headerlink" href="#id21" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1403,8 +1519,8 @@
 </li>
 </ul>
 </section>
-<section id="id19">
-<h2 id="lumina-search-id19">2.35.0<a class="headerlink" href="#id19" title="Link to this heading">¶</a></h2>
+<section id="id22">
+<h2 id="lumina-search-id22">2.35.0<a class="headerlink" href="#id22" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1444,8 +1560,8 @@
 </li>
 </ul>
 </section>
-<section id="id21">
-<h2 id="lumina-search-id21">2.34.0<a class="headerlink" href="#id21" title="Link to this heading">¶</a></h2>
+<section id="id24">
+<h2 id="lumina-search-id24">2.34.0<a class="headerlink" href="#id24" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1497,8 +1613,8 @@
 </li>
 </ul>
 </section>
-<section id="id24">
-<h2 id="lumina-search-id24">2.33.0<a class="headerlink" href="#id24" title="Link to this heading">¶</a></h2>
+<section id="id27">
+<h2 id="lumina-search-id27">2.33.0<a class="headerlink" href="#id27" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1553,8 +1669,8 @@
 </li>
 </ul>
 </section>
-<section id="id25">
-<h2 id="lumina-search-id25">2.32.1<a class="headerlink" href="#id25" title="Link to this heading">¶</a></h2>
+<section id="id28">
+<h2 id="lumina-search-id28">2.32.1<a class="headerlink" href="#id28" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1571,8 +1687,8 @@
 </li>
 </ul>
 </section>
-<section id="id26">
-<h2 id="lumina-search-id26">2.32.0<a class="headerlink" href="#id26" title="Link to this heading">¶</a></h2>
+<section id="id29">
+<h2 id="lumina-search-id29">2.32.0<a class="headerlink" href="#id29" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1603,8 +1719,8 @@
 </li>
 </ul>
 </section>
-<section id="id27">
-<h2 id="lumina-search-id27">2.31.0<a class="headerlink" href="#id27" title="Link to this heading">¶</a></h2>
+<section id="id30">
+<h2 id="lumina-search-id30">2.31.0<a class="headerlink" href="#id30" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1678,8 +1794,8 @@
 </li>
 </ul>
 </section>
-<section id="id28">
-<h2 id="lumina-search-id28">2.30.0<a class="headerlink" href="#id28" title="Link to this heading">¶</a></h2>
+<section id="id31">
+<h2 id="lumina-search-id31">2.30.0<a class="headerlink" href="#id31" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1733,8 +1849,8 @@
 </li>
 </ul>
 </section>
-<section id="id29">
-<h2 id="lumina-search-id29">2.29.0<a class="headerlink" href="#id29" title="Link to this heading">¶</a></h2>
+<section id="id32">
+<h2 id="lumina-search-id32">2.29.0<a class="headerlink" href="#id32" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1792,8 +1908,8 @@
 </li>
 </ul>
 </section>
-<section id="id31">
-<h2 id="lumina-search-id31">2.28.0<a class="headerlink" href="#id31" title="Link to this heading">¶</a></h2>
+<section id="id34">
+<h2 id="lumina-search-id34">2.28.0<a class="headerlink" href="#id34" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1837,8 +1953,8 @@
 </li>
 </ul>
 </section>
-<section id="id32">
-<h2 id="lumina-search-id32">2.27.0<a class="headerlink" href="#id32" title="Link to this heading">¶</a></h2>
+<section id="id35">
+<h2 id="lumina-search-id35">2.27.0<a class="headerlink" href="#id35" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1874,8 +1990,8 @@
 </li>
 </ul>
 </section>
-<section id="id35">
-<h2 id="lumina-search-id35">2.26.0<a class="headerlink" href="#id35" title="Link to this heading">¶</a></h2>
+<section id="id38">
+<h2 id="lumina-search-id38">2.26.0<a class="headerlink" href="#id38" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1932,8 +2048,8 @@
 </li>
 </ul>
 </section>
-<section id="id37">
-<h2 id="lumina-search-id37">2.25.1<a class="headerlink" href="#id37" title="Link to this heading">¶</a></h2>
+<section id="id40">
+<h2 id="lumina-search-id40">2.25.1<a class="headerlink" href="#id40" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1957,8 +2073,8 @@
 </li>
 </ul>
 </section>
-<section id="id40">
-<h2 id="lumina-search-id40">2.25.0<a class="headerlink" href="#id40" title="Link to this heading">¶</a></h2>
+<section id="id43">
+<h2 id="lumina-search-id43">2.25.0<a class="headerlink" href="#id43" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1992,8 +2108,8 @@
 </li>
 </ul>
 </section>
-<section id="id41">
-<h2 id="lumina-search-id41">2.24.0<a class="headerlink" href="#id41" title="Link to this heading">¶</a></h2>
+<section id="id44">
+<h2 id="lumina-search-id44">2.24.0<a class="headerlink" href="#id44" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2031,8 +2147,8 @@
 </li>
 </ul>
 </section>
-<section id="id42">
-<h2 id="lumina-search-id42">2.23.0<a class="headerlink" href="#id42" title="Link to this heading">¶</a></h2>
+<section id="id45">
+<h2 id="lumina-search-id45">2.23.0<a class="headerlink" href="#id45" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2066,8 +2182,8 @@
 </li>
 </ul>
 </section>
-<section id="id44">
-<h2 id="lumina-search-id44">2.22.0<a class="headerlink" href="#id44" title="Link to this heading">¶</a></h2>
+<section id="id47">
+<h2 id="lumina-search-id47">2.22.0<a class="headerlink" href="#id47" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2094,8 +2210,8 @@
 </li>
 </ul>
 </section>
-<section id="id45">
-<h2 id="lumina-search-id45">2.21.0<a class="headerlink" href="#id45" title="Link to this heading">¶</a></h2>
+<section id="id48">
+<h2 id="lumina-search-id48">2.21.0<a class="headerlink" href="#id48" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2123,8 +2239,8 @@
 </li>
 </ul>
 </section>
-<section id="id46">
-<h2 id="lumina-search-id46">2.20.0<a class="headerlink" href="#id46" title="Link to this heading">¶</a></h2>
+<section id="id49">
+<h2 id="lumina-search-id49">2.20.0<a class="headerlink" href="#id49" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2174,8 +2290,8 @@
 </li>
 </ul>
 </section>
-<section id="id50">
-<h2 id="lumina-search-id50">2.19.0<a class="headerlink" href="#id50" title="Link to this heading">¶</a></h2>
+<section id="id53">
+<h2 id="lumina-search-id53">2.19.0<a class="headerlink" href="#id53" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>New Features</p></li>
 <li><dl class="simple">
@@ -2213,8 +2329,8 @@
 </li>
 </ul>
 </section>
-<section id="id51">
-<h2 id="lumina-search-id51">2.18.0<a class="headerlink" href="#id51" title="Link to this heading">¶</a></h2>
+<section id="id54">
+<h2 id="lumina-search-id54">2.18.0<a class="headerlink" href="#id54" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2260,8 +2376,8 @@
 </li>
 </ul>
 </section>
-<section id="id52">
-<h2 id="lumina-search-id52">2.17.0<a class="headerlink" href="#id52" title="Link to this heading">¶</a></h2>
+<section id="id55">
+<h2 id="lumina-search-id55">2.17.0<a class="headerlink" href="#id55" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2300,8 +2416,8 @@
 </li>
 </ul>
 </section>
-<section id="id53">
-<h2 id="lumina-search-id53">2.16.0<a class="headerlink" href="#id53" title="Link to this heading">¶</a></h2>
+<section id="id56">
+<h2 id="lumina-search-id56">2.16.0<a class="headerlink" href="#id56" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2345,8 +2461,8 @@
 </li>
 </ul>
 </section>
-<section id="id54">
-<h2 id="lumina-search-id54">2.15.0<a class="headerlink" href="#id54" title="Link to this heading">¶</a></h2>
+<section id="id57">
+<h2 id="lumina-search-id57">2.15.0<a class="headerlink" href="#id57" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2386,8 +2502,8 @@
 </li>
 </ul>
 </section>
-<section id="id56">
-<h2 id="lumina-search-id56">2.14.0<a class="headerlink" href="#id56" title="Link to this heading">¶</a></h2>
+<section id="id59">
+<h2 id="lumina-search-id59">2.14.0<a class="headerlink" href="#id59" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2443,8 +2559,8 @@
 </li>
 </ul>
 </section>
-<section id="id58">
-<h2 id="lumina-search-id58">2.13.0<a class="headerlink" href="#id58" title="Link to this heading">¶</a></h2>
+<section id="id61">
+<h2 id="lumina-search-id61">2.13.0<a class="headerlink" href="#id61" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2485,8 +2601,8 @@
 </li>
 </ul>
 </section>
-<section id="id59">
-<h2 id="lumina-search-id59">2.12.0<a class="headerlink" href="#id59" title="Link to this heading">¶</a></h2>
+<section id="id62">
+<h2 id="lumina-search-id62">2.12.0<a class="headerlink" href="#id62" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2531,8 +2647,8 @@
 </li>
 </ul>
 </section>
-<section id="id60">
-<h2 id="lumina-search-id60">2.11.0<a class="headerlink" href="#id60" title="Link to this heading">¶</a></h2>
+<section id="id63">
+<h2 id="lumina-search-id63">2.11.0<a class="headerlink" href="#id63" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2615,8 +2731,8 @@
 </li>
 </ul>
 </section>
-<section id="id62">
-<h2 id="lumina-search-id62">2.10.0<a class="headerlink" href="#id62" title="Link to this heading">¶</a></h2>
+<section id="id65">
+<h2 id="lumina-search-id65">2.10.0<a class="headerlink" href="#id65" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2672,8 +2788,8 @@
 </li>
 </ul>
 </section>
-<section id="id63">
-<h2 id="lumina-search-id63">2.9.0<a class="headerlink" href="#id63" title="Link to this heading">¶</a></h2>
+<section id="id66">
+<h2 id="lumina-search-id66">2.9.0<a class="headerlink" href="#id66" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug Fixes and Improvements</dt><dd><ul>
@@ -2714,8 +2830,8 @@
 </li>
 </ul>
 </section>
-<section id="id65">
-<h2 id="lumina-search-id65">2.8.0<a class="headerlink" href="#id65" title="Link to this heading">¶</a></h2>
+<section id="id68">
+<h2 id="lumina-search-id68">2.8.0<a class="headerlink" href="#id68" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2782,8 +2898,8 @@
 </li>
 </ul>
 </section>
-<section id="id69">
-<h2 id="lumina-search-id69">2.7.0<a class="headerlink" href="#id69" title="Link to this heading">¶</a></h2>
+<section id="id72">
+<h2 id="lumina-search-id72">2.7.0<a class="headerlink" href="#id72" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2825,8 +2941,8 @@
 </li>
 </ul>
 </section>
-<section id="id70">
-<h2 id="lumina-search-id70">2.6.0<a class="headerlink" href="#id70" title="Link to this heading">¶</a></h2>
+<section id="id73">
+<h2 id="lumina-search-id73">2.6.0<a class="headerlink" href="#id73" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2892,8 +3008,8 @@
 </li>
 </ul>
 </section>
-<section id="id71">
-<h2 id="lumina-search-id71">2.5.0<a class="headerlink" href="#id71" title="Link to this heading">¶</a></h2>
+<section id="id74">
+<h2 id="lumina-search-id74">2.5.0<a class="headerlink" href="#id74" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2941,8 +3057,8 @@
 </li>
 </ul>
 </section>
-<section id="id72">
-<h2 id="lumina-search-id72">2.4.0<a class="headerlink" href="#id72" title="Link to this heading">¶</a></h2>
+<section id="id75">
+<h2 id="lumina-search-id75">2.4.0<a class="headerlink" href="#id75" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2990,8 +3106,8 @@
 </li>
 </ul>
 </section>
-<section id="id73">
-<h2 id="lumina-search-id73">2.3.0<a class="headerlink" href="#id73" title="Link to this heading">¶</a></h2>
+<section id="id76">
+<h2 id="lumina-search-id76">2.3.0<a class="headerlink" href="#id76" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3023,8 +3139,8 @@
 </li>
 </ul>
 </section>
-<section id="id74">
-<h2 id="lumina-search-id74">2.2.0<a class="headerlink" href="#id74" title="Link to this heading">¶</a></h2>
+<section id="id77">
+<h2 id="lumina-search-id77">2.2.0<a class="headerlink" href="#id77" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3069,8 +3185,8 @@
 </li>
 </ul>
 </section>
-<section id="id75">
-<h2 id="lumina-search-id75">2.1.0<a class="headerlink" href="#id75" title="Link to this heading">¶</a></h2>
+<section id="id78">
+<h2 id="lumina-search-id78">2.1.0<a class="headerlink" href="#id78" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3109,8 +3225,8 @@
 </li>
 </ul>
 </section>
-<section id="id76">
-<h2 id="lumina-search-id76">2.0.0<a class="headerlink" href="#id76" title="Link to this heading">¶</a></h2>
+<section id="id79">
+<h2 id="lumina-search-id79">2.0.0<a class="headerlink" href="#id79" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3172,8 +3288,8 @@
 </li>
 </ul>
 </section>
-<section id="id77">
-<h2 id="lumina-search-id77">1.35.1<a class="headerlink" href="#id77" title="Link to this heading">¶</a></h2>
+<section id="id80">
+<h2 id="lumina-search-id80">1.35.1<a class="headerlink" href="#id80" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3184,8 +3300,8 @@
 </li>
 </ul>
 </section>
-<section id="id78">
-<h2 id="lumina-search-id78">1.35.0<a class="headerlink" href="#id78" title="Link to this heading">¶</a></h2>
+<section id="id81">
+<h2 id="lumina-search-id81">1.35.0<a class="headerlink" href="#id81" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3210,8 +3326,8 @@
 </li>
 </ul>
 </section>
-<section id="id79">
-<h2 id="lumina-search-id79">1.34.0<a class="headerlink" href="#id79" title="Link to this heading">¶</a></h2>
+<section id="id82">
+<h2 id="lumina-search-id82">1.34.0<a class="headerlink" href="#id82" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3238,8 +3354,8 @@
 </li>
 </ul>
 </section>
-<section id="id80">
-<h2 id="lumina-search-id80">1.33.5<a class="headerlink" href="#id80" title="Link to this heading">¶</a></h2>
+<section id="id83">
+<h2 id="lumina-search-id83">1.33.5<a class="headerlink" href="#id83" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3251,8 +3367,8 @@
 </li>
 </ul>
 </section>
-<section id="id81">
-<h2 id="lumina-search-id81">1.33.0<a class="headerlink" href="#id81" title="Link to this heading">¶</a></h2>
+<section id="id84">
+<h2 id="lumina-search-id84">1.33.0<a class="headerlink" href="#id84" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3269,8 +3385,8 @@ QuantSim V2.</p></li>
 </li>
 </ul>
 </section>
-<section id="id82">
-<h2 id="lumina-search-id82">1.32.0<a class="headerlink" href="#id82" title="Link to this heading">¶</a></h2>
+<section id="id85">
+<h2 id="lumina-search-id85">1.32.0<a class="headerlink" href="#id85" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3298,8 +3414,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id83">
-<h2 id="lumina-search-id83">1.31.0<a class="headerlink" href="#id83" title="Link to this heading">¶</a></h2>
+<section id="id86">
+<h2 id="lumina-search-id86">1.31.0<a class="headerlink" href="#id86" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>ONNX</dt><dd><ul>
@@ -3321,8 +3437,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id84">
-<h2 id="lumina-search-id84">1.30.0<a class="headerlink" href="#id84" title="Link to this heading">¶</a></h2>
+<section id="id87">
+<h2 id="lumina-search-id87">1.30.0<a class="headerlink" href="#id87" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>ONNX</dt><dd><ul>
@@ -3334,8 +3450,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id85">
-<h2 id="lumina-search-id85">1.29.0<a class="headerlink" href="#id85" title="Link to this heading">¶</a></h2>
+<section id="id88">
+<h2 id="lumina-search-id88">1.29.0<a class="headerlink" href="#id88" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3361,8 +3477,8 @@ operators. Currently this option is only supported when using 8bit per-tensor qu
 </li>
 </ul>
 </section>
-<section id="id86">
-<h2 id="lumina-search-id86">1.28.0<a class="headerlink" href="#id86" title="Link to this heading">¶</a></h2>
+<section id="id89">
+<h2 id="lumina-search-id89">1.28.0<a class="headerlink" href="#id89" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3390,8 +3506,8 @@ can be used with current QNN/SNPE tools for debugging accuracy problems.</p></li
 </li>
 </ul>
 </section>
-<section id="id87">
-<h2 id="lumina-search-id87">1.27.0<a class="headerlink" href="#id87" title="Link to this heading">¶</a></h2>
+<section id="id90">
+<h2 id="lumina-search-id90">1.27.0<a class="headerlink" href="#id90" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3431,8 +3547,8 @@ can be used with current QNN/SNPE tools for debugging accuracy problems.</p></li
 </li>
 </ul>
 </section>
-<section id="id88">
-<h2 id="lumina-search-id88">1.26.0<a class="headerlink" href="#id88" title="Link to this heading">¶</a></h2>
+<section id="id91">
+<h2 id="lumina-search-id91">1.26.0<a class="headerlink" href="#id91" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3479,8 +3595,8 @@ their model architectures accordingly.</p></li>
 </li>
 </ul>
 </section>
-<section id="id89">
-<h2 id="lumina-search-id89">1.25.0<a class="headerlink" href="#id89" title="Link to this heading">¶</a></h2>
+<section id="id92">
+<h2 id="lumina-search-id92">1.25.0<a class="headerlink" href="#id92" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3523,8 +3639,8 @@ encodings</p></li>
 </li>
 </ul>
 </section>
-<section id="id90">
-<h2 id="lumina-search-id90">1.24.0<a class="headerlink" href="#id90" title="Link to this heading">¶</a></h2>
+<section id="id93">
+<h2 id="lumina-search-id93">1.24.0<a class="headerlink" href="#id93" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3566,8 +3682,8 @@ single level of subclassing and does not support lambdas.</p></li>
 </li>
 </ul>
 </section>
-<section id="id91">
-<h2 id="lumina-search-id91">1.23.0<a class="headerlink" href="#id91" title="Link to this heading">¶</a></h2>
+<section id="id94">
+<h2 id="lumina-search-id94">1.23.0<a class="headerlink" href="#id94" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3612,8 +3728,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id92">
-<h2 id="lumina-search-id92">1.22.2<a class="headerlink" href="#id92" title="Link to this heading">¶</a></h2>
+<section id="id95">
+<h2 id="lumina-search-id95">1.22.2<a class="headerlink" href="#id95" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Tensorflow</dt><dd><ul>
@@ -3626,8 +3742,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id93">
-<h2 id="lumina-search-id93">1.22.1<a class="headerlink" href="#id93" title="Link to this heading">¶</a></h2>
+<section id="id96">
+<h2 id="lumina-search-id96">1.22.1<a class="headerlink" href="#id96" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3653,8 +3769,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id94">
-<h2 id="lumina-search-id94">1.22.0<a class="headerlink" href="#id94" title="Link to this heading">¶</a></h2>
+<section id="id97">
+<h2 id="lumina-search-id97">1.22.0<a class="headerlink" href="#id97" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3666,8 +3782,8 @@ encoder layers)</p></li>
 </li>
 </ul>
 </section>
-<section id="id95">
-<h2 id="lumina-search-id95">1.21.0<a class="headerlink" href="#id95" title="Link to this heading">¶</a></h2>
+<section id="id98">
+<h2 id="lumina-search-id98">1.21.0<a class="headerlink" href="#id98" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3703,8 +3819,8 @@ encoder layers)</p></li>
 </li>
 </ul>
 </section>
-<section id="id96">
-<h2 id="lumina-search-id96">1.20.0<a class="headerlink" href="#id96" title="Link to this heading">¶</a></h2>
+<section id="id99">
+<h2 id="lumina-search-id99">1.20.0<a class="headerlink" href="#id99" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3732,8 +3848,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id97">
-<h2 id="lumina-search-id97">1.19.1<a class="headerlink" href="#id97" title="Link to this heading">¶</a></h2>
+<section id="id100">
+<h2 id="lumina-search-id100">1.19.1<a class="headerlink" href="#id100" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3747,8 +3863,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id98">
-<h2 id="lumina-search-id98">1.18.0<a class="headerlink" href="#id98" title="Link to this heading">¶</a></h2>
+<section id="id101">
+<h2 id="lumina-search-id101">1.18.0<a class="headerlink" href="#id101" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Common</dt><dd><ul>
@@ -3760,8 +3876,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id99">
-<h2 id="lumina-search-id99">1.17.0<a class="headerlink" href="#id99" title="Link to this heading">¶</a></h2>
+<section id="id102">
+<h2 id="lumina-search-id102">1.17.0<a class="headerlink" href="#id102" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>TensorFlow</dt><dd><ul>
@@ -3779,8 +3895,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id100">
-<h2 id="lumina-search-id100">1.16.2<a class="headerlink" href="#id100" title="Link to this heading">¶</a></h2>
+<section id="id103">
+<h2 id="lumina-search-id103">1.16.2<a class="headerlink" href="#id103" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3792,23 +3908,23 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id101">
-<h2 id="lumina-search-id101">1.16.1<a class="headerlink" href="#id101" title="Link to this heading">¶</a></h2>
+<section id="id104">
+<h2 id="lumina-search-id104">1.16.1<a class="headerlink" href="#id104" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Added separate packages for CPU and GPU models. This allows users with CPU-only hosts to run AIMET.</p></li>
 <li><p>Added separate packages for PyTorch and TensorFlow. Reduces the number of dependencies that users would need to install.</p></li>
 </ul>
 </section>
-<section id="id102">
-<h2 id="lumina-search-id102">1.16.0<a class="headerlink" href="#id102" title="Link to this heading">¶</a></h2>
+<section id="id105">
+<h2 id="lumina-search-id105">1.16.0<a class="headerlink" href="#id105" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Ported AIMET PyTorch to work with PyTorch ver 1.7.1 with CUDA 11.0</p></li>
 <li><p>AIMET PyTorch and AIMET TensorFlow are now available as separate packages</p></li>
 <li><p>Version of the AIMET PyTorch and AIMET TensorFlow packages for CPU-only machines are now available</p></li>
 </ul>
 </section>
-<section id="id103">
-<h2 id="lumina-search-id103">1.13.0<a class="headerlink" href="#id103" title="Link to this heading">¶</a></h2>
+<section id="id106">
+<h2 id="lumina-search-id106">1.13.0<a class="headerlink" href="#id106" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3827,41 +3943,50 @@ version 1.15</p></li>
 
                 </div>
             </article>
-            
+            <div data-pagefind-ignore>
 
-                <div data-pagefind-ignore>
-
-                    <footer class="mt-10 border-t border-lumina-border pt-6">
-    
-    
-        <nav class="flex justify-between gap-4 mb-8"
-             aria-label="Page navigation">
-            
-                <a href="apiref/index.html"
-                   class="group flex flex-col items-start gap-1 rounded-lg border border-lumina-border p-4 no-underline hover:border-lumina-accent hover:bg-lumina-bg-secondary active:bg-lumina-accent-light transition-colors duration-150 flex-1">
-                    <span class="text-xs text-lumina-text-muted">Previous</span>
-                    <span class="text-sm font-medium text-lumina-text group-hover:text-lumina-accent transition-colors"><span class="inline-block rtl:-scale-x-100">←</span> AIMET API</span>
-                </a>
-            
-            
-                <a href="external/index.html"
-                   class="group flex flex-col items-end gap-1 rounded-lg border border-lumina-border p-4 no-underline hover:border-lumina-accent hover:bg-lumina-bg-secondary active:bg-lumina-accent-light transition-colors duration-150 flex-1">
-                    <span class="text-xs text-lumina-text-muted">Next</span>
-                    <span class="text-sm font-medium text-lumina-text group-hover:text-lumina-accent transition-colors">External resources <span class="inline-block rtl:-scale-x-100">→</span></span>
-                </a>
-            
-        </nav>
-    
-    
-    
-    
-    
-</footer>
-
-                </div>
+                
 
 
-            
+
+    <footer class="lumina-page-footer">
+        
+            <nav class="lumina-page-nav" aria-label="Page navigation">
+                
+                    <a href="specs/torch_model_guidelines.html" rel="prev" class="group lumina-page-nav-prev">
+                        <span class="lumina-page-nav-label">Previous</span>
+                        <span class="lumina-page-nav-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-page-nav-arrow rtl:-scale-x-100" aria-hidden="true"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg>
+                            <span>PyTorch model guidelines</span>
+                        </span>
+                    </a>
+                
+                
+                    <a href="glossary.html" rel="next" class="group lumina-page-nav-next">
+                        <span class="lumina-page-nav-label">Next</span>
+                        <span class="lumina-page-nav-title">
+                            <span>Glossary</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-page-nav-arrow rtl:-scale-x-100" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                        </span>
+                    </a>
+                
+            </nav>
+        
+        
+            <div class="lumina-page-meta">
+                
+                
+                    <p class="lumina-page-meta-copyright">
+                        © Qualcomm Technologies, Inc. and/or its subsidiaries
+                    </p>
+                
+                
+            </div>
+        
+    </footer>
+
+
+            </div>
         </main>
         
             <aside id="lumina-toc">
@@ -3876,82 +4001,83 @@ version 1.15</p></li>
                  x-data="scrollspy()">
                 <ul>
 <li><a class="reference internal" href="#">Release notes</a><ul>
-<li><a class="reference internal" href="#id1">2.<wbr>45.<wbr>0</a></li>
-<li><a class="reference internal" href="#id2">2.<wbr>44.<wbr>0</a></li>
-<li><a class="reference internal" href="#id4">2.<wbr>43.<wbr>0</a></li>
-<li><a class="reference internal" href="#id6">2.<wbr>42.<wbr>0</a></li>
-<li><a class="reference internal" href="#id7">2.<wbr>41.<wbr>0</a></li>
-<li><a class="reference internal" href="#id9">2.<wbr>40.<wbr>0</a></li>
-<li><a class="reference internal" href="#id11">2.<wbr>39.<wbr>0</a></li>
-<li><a class="reference internal" href="#id12">2.<wbr>38.<wbr>0</a></li>
-<li><a class="reference internal" href="#id13">2.<wbr>37.<wbr>0</a></li>
-<li><a class="reference internal" href="#id15">2.<wbr>36.<wbr>0</a></li>
-<li><a class="reference internal" href="#id18">2.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id19">2.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id21">2.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id24">2.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id25">2.<wbr>32.<wbr>1</a></li>
-<li><a class="reference internal" href="#id26">2.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id27">2.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id28">2.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id29">2.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id31">2.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id32">2.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id35">2.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id37">2.<wbr>25.<wbr>1</a></li>
-<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id41">2.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id42">2.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id44">2.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id45">2.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id46">2.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id50">2.<wbr>19.<wbr>0</a></li>
-<li><a class="reference internal" href="#id51">2.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id52">2.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id53">2.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id54">2.<wbr>15.<wbr>0</a></li>
-<li><a class="reference internal" href="#id56">2.<wbr>14.<wbr>0</a></li>
-<li><a class="reference internal" href="#id58">2.<wbr>13.<wbr>0</a></li>
-<li><a class="reference internal" href="#id59">2.<wbr>12.<wbr>0</a></li>
-<li><a class="reference internal" href="#id60">2.<wbr>11.<wbr>0</a></li>
-<li><a class="reference internal" href="#id62">2.<wbr>10.<wbr>0</a></li>
-<li><a class="reference internal" href="#id63">2.<wbr>9.<wbr>0</a></li>
-<li><a class="reference internal" href="#id65">2.<wbr>8.<wbr>0</a></li>
-<li><a class="reference internal" href="#id69">2.<wbr>7.<wbr>0</a></li>
-<li><a class="reference internal" href="#id70">2.<wbr>6.<wbr>0</a></li>
-<li><a class="reference internal" href="#id71">2.<wbr>5.<wbr>0</a></li>
-<li><a class="reference internal" href="#id72">2.<wbr>4.<wbr>0</a></li>
-<li><a class="reference internal" href="#id73">2.<wbr>3.<wbr>0</a></li>
-<li><a class="reference internal" href="#id74">2.<wbr>2.<wbr>0</a></li>
-<li><a class="reference internal" href="#id75">2.<wbr>1.<wbr>0</a></li>
-<li><a class="reference internal" href="#id76">2.<wbr>0.<wbr>0</a></li>
-<li><a class="reference internal" href="#id77">1.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id78">1.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id79">1.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id80">1.<wbr>33.<wbr>5</a></li>
-<li><a class="reference internal" href="#id81">1.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id82">1.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id83">1.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id84">1.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id85">1.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id86">1.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id87">1.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id88">1.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id89">1.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id90">1.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id91">1.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id92">1.<wbr>22.<wbr>2</a></li>
-<li><a class="reference internal" href="#id93">1.<wbr>22.<wbr>1</a></li>
-<li><a class="reference internal" href="#id94">1.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id95">1.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id96">1.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id97">1.<wbr>19.<wbr>1</a></li>
-<li><a class="reference internal" href="#id98">1.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id99">1.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id100">1.<wbr>16.<wbr>2</a></li>
-<li><a class="reference internal" href="#id101">1.<wbr>16.<wbr>1</a></li>
-<li><a class="reference internal" href="#id102">1.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id103">1.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id1">2.<wbr>46.<wbr>0</a></li>
+<li><a class="reference internal" href="#id3">2.<wbr>45.<wbr>0</a></li>
+<li><a class="reference internal" href="#id4">2.<wbr>44.<wbr>0</a></li>
+<li><a class="reference internal" href="#id6">2.<wbr>43.<wbr>0</a></li>
+<li><a class="reference internal" href="#id8">2.<wbr>42.<wbr>0</a></li>
+<li><a class="reference internal" href="#id9">2.<wbr>41.<wbr>0</a></li>
+<li><a class="reference internal" href="#id11">2.<wbr>40.<wbr>0</a></li>
+<li><a class="reference internal" href="#id13">2.<wbr>39.<wbr>0</a></li>
+<li><a class="reference internal" href="#id14">2.<wbr>38.<wbr>0</a></li>
+<li><a class="reference internal" href="#id16">2.<wbr>37.<wbr>0</a></li>
+<li><a class="reference internal" href="#id18">2.<wbr>36.<wbr>0</a></li>
+<li><a class="reference internal" href="#id21">2.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id22">2.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id24">2.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id27">2.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id28">2.<wbr>32.<wbr>1</a></li>
+<li><a class="reference internal" href="#id29">2.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id30">2.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id31">2.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id32">2.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id34">2.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id35">2.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id38">2.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>1</a></li>
+<li><a class="reference internal" href="#id43">2.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id44">2.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id45">2.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id47">2.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id48">2.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id49">2.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id53">2.<wbr>19.<wbr>0</a></li>
+<li><a class="reference internal" href="#id54">2.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id55">2.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id56">2.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id57">2.<wbr>15.<wbr>0</a></li>
+<li><a class="reference internal" href="#id59">2.<wbr>14.<wbr>0</a></li>
+<li><a class="reference internal" href="#id61">2.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id62">2.<wbr>12.<wbr>0</a></li>
+<li><a class="reference internal" href="#id63">2.<wbr>11.<wbr>0</a></li>
+<li><a class="reference internal" href="#id65">2.<wbr>10.<wbr>0</a></li>
+<li><a class="reference internal" href="#id66">2.<wbr>9.<wbr>0</a></li>
+<li><a class="reference internal" href="#id68">2.<wbr>8.<wbr>0</a></li>
+<li><a class="reference internal" href="#id72">2.<wbr>7.<wbr>0</a></li>
+<li><a class="reference internal" href="#id73">2.<wbr>6.<wbr>0</a></li>
+<li><a class="reference internal" href="#id74">2.<wbr>5.<wbr>0</a></li>
+<li><a class="reference internal" href="#id75">2.<wbr>4.<wbr>0</a></li>
+<li><a class="reference internal" href="#id76">2.<wbr>3.<wbr>0</a></li>
+<li><a class="reference internal" href="#id77">2.<wbr>2.<wbr>0</a></li>
+<li><a class="reference internal" href="#id78">2.<wbr>1.<wbr>0</a></li>
+<li><a class="reference internal" href="#id79">2.<wbr>0.<wbr>0</a></li>
+<li><a class="reference internal" href="#id80">1.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id81">1.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id82">1.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id83">1.<wbr>33.<wbr>5</a></li>
+<li><a class="reference internal" href="#id84">1.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id85">1.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id86">1.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id87">1.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id88">1.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id89">1.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id90">1.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id91">1.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id92">1.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id93">1.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id94">1.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id95">1.<wbr>22.<wbr>2</a></li>
+<li><a class="reference internal" href="#id96">1.<wbr>22.<wbr>1</a></li>
+<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id98">1.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id99">1.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id100">1.<wbr>19.<wbr>1</a></li>
+<li><a class="reference internal" href="#id101">1.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id102">1.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id103">1.<wbr>16.<wbr>2</a></li>
+<li><a class="reference internal" href="#id104">1.<wbr>16.<wbr>1</a></li>
+<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id106">1.<wbr>13.<wbr>0</a></li>
 </ul>
 </li>
 </ul>

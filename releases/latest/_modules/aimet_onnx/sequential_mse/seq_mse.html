@@ -9,11 +9,11 @@
     <title>aimet_onnx.sequential_mse.seq_mse &#8212; AI Model Efficiency Toolkit</title>
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ed8a8c84" />
     <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../../../_static/pygments_dark.css?v=5175e31d" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/lumina.css?v=14a47afc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/lumina.css?v=78806935" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/aimet-lumina.css?v=b1a32206" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/aimet-lumina.css?v=7b4292eb" />
     <script defer="defer" src="../../../_static/documentation_options.js?v=5929fcd5"></script>
     <script defer="defer" src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script defer="defer" src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
@@ -21,7 +21,7 @@
     <script defer="defer" src="../../../_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="../../../_static/lumina.js?v=99e11a7f"></script>
+    <script defer="defer" src="../../../_static/lumina.js?v=e2131e30"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/_modules/aimet_onnx/sequential_mse/seq_mse.html" />
     <link rel="icon" href="../../../_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
@@ -148,7 +148,7 @@
                     
                         <a href="../../../versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.45.0</a>
+                           title="See other versions">v2.46.0</a>
                     
                 </span>
             
@@ -313,50 +313,91 @@
             <nav class="lumina-sidebar-nav"
                  aria-label="Main navigation"
                  x-data="sidebarNav()">
-                <ul>
-<li class="toctree-l1"><a class="reference internal" href="../../../overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../overview/install/index.html">Install</a></li>
+                <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="../../../techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../../techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -365,68 +406,50 @@
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../../techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../../apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../../ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../../apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
             </nav>
         
+
         
-            <div class="lumina-sidebar-footer">
-                Built with
-                <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                   target="_blank"
-                   rel="noopener">
-                    <svg class="lumina-sidebar-footer-icon"
-                         viewBox="0 0 32 32"
-                         fill="none"
-                         aria-hidden="true">
-                        <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
-                        <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
-                        <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
-                    </svg>
-                Lumina</a>
-                <span class="lumina-sidebar-footer-version">v2.23.0</span>
-            </div>
-        
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
     </div>
     
     <template x-teleport="body">
@@ -467,50 +490,91 @@
                     <nav class="lumina-sidebar-nav"
                          aria-label="Main navigation"
                          x-data="sidebarNav()">
-                        <ul>
-<li class="toctree-l1"><a class="reference internal" href="../../../overview/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../overview/install/quick-start.html">Quick Start</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../overview/install/index.html">Install</a></li>
+                        <p class="caption" role="heading"><span class="caption-text">Learn</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>Get started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/quick_start.html">Quick start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/install.html">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../tutorials/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg>Tutorials</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_workflow.html">Quantization Workflow</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantsim.html">Quantization Simulation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_recipe.html">Quantization Recipes for LLMs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/quantization_recipe_torch.html">Quantization Recipes for LLMs (AIMET Torch)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/notebooks.html">Example Notebooks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/channel_pruning.html">Model compression using channel pruning</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/spatial_svd.html">Model compression using spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../tutorials/notebooks/torch/compression/spatial_svd_channel_pruning.html">Model compression using spatial SVD and channel pruning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/calibrate.html">2. Calibrate and evaluate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/baseline.html">3. Find a baseline precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/lite_mp.html">4. Lite mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/amp.html">5. Automatic mixed precision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/advanced_ptq.html">6. Advanced PTQ techniques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/qat.html">7. Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/deploy.html">8. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../guide/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/on_target_inference.html">Running Quantized Models on-device</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../tutorials/debugging_guidelines.html">Debugging Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../genai_guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg>Guide: GenAI models</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/prepare_model.html">1. Prepare the model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/baseline.html">2. Create QuantSim and FP16 reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/sensitivity.html">3. Find what's sensitive</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/weights.html">4. Recover weight accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/activations.html">5. Recover activation accuracy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/combine.html">6. Combine and verify</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/deploy.html">7. Export and deploy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/recipes.html">Recipes and results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../genai_guide/lora.html">Quantized LoRA</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></svg>Examples</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/onnx/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/v2/qat.html">Quantization-Aware Training (QAT)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/qat_range_learning.html">Quantization-aware training with range learning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/cle.html">Cross-Layer Equalization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/adaround.html">Adaptive Rounding (AdaRound)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/AMP.html">Automatic Mixed-Precision (AMP)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/bn_reestimation.html">Quantization-Aware Training with BatchNorm Re-estimation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../examples/notebooks/torch/quantization/quant_analyzer.html">Quant Analyzer</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/ptq.html">Post Training Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/qat.html">Quantization Aware Training</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/blockwise.html">Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/lpbq.html">Low-Power Blockwise Quantization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/onnx_qdq.html">Convert existing AIMET encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/quantization/index.html">Quantization simulation and formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/quantsim.html">Quantization simulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/lpbq.html">Low-Power Blockwise Quantization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/quantization/blockwise.html">Blockwise quantization</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/transforms/index.html">Graph and weight transforms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/bnf.html">Batch norm folding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/cle.html">Cross-layer equalization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/bn.html">Batch norm re-estimation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/transforms/spinquant.html">SpinQuant</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/weight_optimization/index.html">Weight optimization</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/adaround.html">AdaRound</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/seq_mse.html">Sequential MSE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/adascale.html">AdaScale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/weight_optimization/omniquant.html">OmniQuant</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="../../../techniques/mixed_precision/index.html">Mixed precision</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/litemp.html">Lite mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/mmp.html">Manual mixed precision</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/mixed_precision/amp.html">Automatic mixed precision</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../techniques/training/index.html">Training-based</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/training/qat.html">Quantization-aware training</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../techniques/training/quantized_lora/index.html">Quantized LoRA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../techniques/training/quantized_lora/qw_lora.html">QW-LoRa</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../techniques/training/quantized_lora/qwa_lora.html">QWA-LoRa</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../../techniques/analysis_tools/index.html">Analysis tools</a><ul>
@@ -519,58 +583,50 @@
 <li class="toctree-l3"><a class="reference internal" href="../../../techniques/analysis_tools/layer_output_generation.html">Layer output generation</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../../techniques/compression/index.html">Compression</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/feature_guidebook.html">Compression guidebook</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/greedy_compression_ratio_selection.html">Greedy compression ratio selection</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/visualization_compression.html">Visualization</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/weight_svd.html">Weight SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/spatial_svd.html">Spatial SVD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../techniques/compression/channel_pruning.html">Channel pruning</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../../techniques/compression/winnowing.html">Winnowing</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../../../apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../specs/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Specifications</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/runtime_config.html">Runtime configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/encoding_spec.html">Encoding format specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/onnx_qdq.html">Convert encodings to ONNX QDQ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../specs/torch_model_guidelines.html">PyTorch model guidelines</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../../ptq_techniques/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>PTQ Techniques</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/adaround.html">Adaptive rounding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/seq_mse.html">Sequential MSE</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/bnf.html">Batch norm folding</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/cle.html">Cross-layer equalization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/adascale.html">AdaScale</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/bn.html">Batch norm re-estimation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/index.html">Quantized LoRa</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/qw_lora.html">QW-LoRa</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../../../ptq_techniques/quantized_LoRa/qwa_lora.html">QWA-LoRa</a></li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/omniquant.html">OmniQuant</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../ptq_techniques/spinquant.html">SpinQuant</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="../../../apiref/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>API Reference</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release Notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External Resources</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../release_notes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-apps/">Qualcomm Hub Apps</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://aihub.qualcomm.com/">Qualcomm AI Hub</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 </ul>
 
                     </nav>
                 
+
                 
-                    <div class="lumina-sidebar-footer">
-                        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
-                           target="_blank"
-                           rel="noopener">Lumina</a>
-                        <span class="lumina-sidebar-footer-version">v2.23.0</span>
-                    </div>
-                
+
+    <div class="lumina-sidebar-footer">
+        Built with
+        <a href="https://github.com/r4sky0/sphinx-lumina-theme"
+           target="_blank"
+           rel="noopener">
+            <svg class="lumina-sidebar-footer-icon"
+                 viewBox="0 0 32 32"
+                 fill="none"
+                 aria-hidden="true">
+                <path d="M16 3L28 27H4L16 3Z" stroke="currentColor" stroke-width="2.5" fill="none" />
+                <path d="M16 10L8 27H16" fill="currentColor" opacity="0.15" />
+                <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
+            </svg>
+        Lumina</a>
+        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+    </div>
+
+
             </div>
         </div>
     </template>
@@ -643,7 +699,7 @@
 
 <span class="c1"># pylint: disable=no-name-in-module, ungrouped-imports, too-many-lines</span>
 
-<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">List</span><span class="p">,</span> <span class="n">Dict</span><span class="p">,</span> <span class="n">Collection</span><span class="p">,</span> <span class="n">Iterable</span><span class="p">,</span> <span class="n">Union</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">,</span> <span class="n">Optional</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">List</span><span class="p">,</span> <span class="n">Dict</span><span class="p">,</span> <span class="n">Collection</span><span class="p">,</span> <span class="n">Iterable</span><span class="p">,</span> <span class="n">Union</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">,</span> <span class="n">Optional</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">defaultdict</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
@@ -673,10 +729,12 @@
     <span class="n">get_torch_device</span><span class="p">,</span>
     <span class="n">map_np_dtype_to_torch</span><span class="p">,</span>
     <span class="n">_BFLOAT16</span><span class="p">,</span>
+    <span class="n">_numpy_to_torch</span><span class="p">,</span>
     <span class="n">_onnx_element_type</span><span class="p">,</span>
     <span class="n">_run_session_to_numpy</span><span class="p">,</span>
 <span class="p">)</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">aimet_onnx.blockwise_sampler</span><span class="w"> </span><span class="kn">import</span> <span class="n">BlockwiseSampler</span><span class="p">,</span> <span class="n">SamplingPlan</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">aimet_onnx.ir_utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_weight_value</span><span class="p">,</span> <span class="n">static_tensor</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">aimet_onnx.sequential_mse.frontier</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
     <span class="n">FrontierPlan</span><span class="p">,</span>
     <span class="n">SeqMseLayer</span><span class="p">,</span>
@@ -685,6 +743,13 @@
     <span class="n">is_supported_op</span><span class="p">,</span>
     <span class="n">plan_frontier</span><span class="p">,</span>
     <span class="n">resolve_nodes_to_exclude</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">aimet_onnx.sequential_mse.hessian</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">accumulate_hessian</span><span class="p">,</span>
+    <span class="n">hessian_loss</span><span class="p">,</span>
+    <span class="n">input_as_rows</span><span class="p">,</span>
+    <span class="n">weight_as_matrix</span><span class="p">,</span>
+    <span class="n">zeros_hessian</span><span class="p">,</span>
 <span class="p">)</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">aimet_onnx.sequential_mse.progress</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
     <span class="n">SeqMseProgress</span><span class="p">,</span>
@@ -703,7 +768,7 @@
 
 
 <div class="viewcode-block" id="apply_seq_mse">
-<a class="viewcode-back" href="../../../ptq_techniques/seq_mse.html#aimet_onnx.apply_seq_mse">[docs]</a>
+<a class="viewcode-back" href="../../../techniques/weight_optimization/seq_mse.html#aimet_onnx.apply_seq_mse">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">apply_seq_mse</span><span class="p">(</span>
     <span class="n">sim</span><span class="p">:</span> <span class="n">QuantizationSimModel</span><span class="p">,</span>
     <span class="n">inputs</span><span class="p">:</span> <span class="n">Collection</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
@@ -734,7 +799,12 @@
 <span class="sd">    :param num_batches: Number of batches.</span>
 <span class="sd">    :param num_candidates: Number of candidates to perform grid search. Default 20.</span>
 <span class="sd">    :param inp_symmetry: Input symmetry. Available options are 'asym', 'symfp' and 'symqt'. Default 'symqt'.</span>
-<span class="sd">    :param loss_fn: Loss function. Available options are 'mse', 'l1' and 'sqnr'. Default 'mse'.</span>
+<span class="sd">    :param loss_fn: Loss function. Available options are 'mse', 'l1', 'sqnr' and 'mse-hessian'.</span>
+<span class="sd">        'mse-hessian' gives the same loss as 'mse', computed from the weights and the Hessian</span>
+<span class="sd">        of the layer inputs instead of running the layers for every candidate. Ops it does not</span>
+<span class="sd">        support (e.g. Conv with a kernel larger than 1x1) are scored with 'mse'. It computes</span>
+<span class="sd">        in torch, so with TF32 matmuls enabled (torch.backends.cuda.matmul.allow_tf32) its</span>
+<span class="sd">        loss is less precise and may pick other candidates than 'mse'. Default 'mse'.</span>
 <span class="sd">    """</span>
 
     <span class="n">num_batches</span><span class="p">:</span> <span class="nb">int</span>
@@ -766,6 +836,9 @@
 <span class="sd">        :param data_loader: The set of input samples to use during optimization</span>
 <span class="sd">        nodes_to_exclude: List of supported node name(s) to exclude from sequential MSE optimization</span>
 <span class="sd">        """</span>
+        <span class="k">if</span> <span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="o">*</span><span class="bp">self</span><span class="o">.</span><span class="n">_OUTPUT_LOSSES</span><span class="p">,</span> <span class="s2">"mse-hessian"</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Invalid loss function: </span><span class="si">{</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
         <span class="bp">self</span><span class="o">.</span><span class="n">sim</span> <span class="o">=</span> <span class="n">sim</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">params</span> <span class="o">=</span> <span class="n">params</span>
 
@@ -1014,6 +1087,26 @@
         <span class="n">quantizer</span><span class="o">.</span><span class="n">compute_encodings</span><span class="p">()</span>
         <span class="n">quantizer</span><span class="o">.</span><span class="n">op_mode</span> <span class="o">=</span> <span class="n">TensorQuantizerOpMode</span><span class="o">.</span><span class="n">quantizeDequantize</span>
 
+    <span class="k">def</span><span class="w"> </span><span class="nf">_set_candidates</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">layers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">SeqMseLayer</span><span class="p">],</span>
+        <span class="n">initial_min_max</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">candidate_index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+    <span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Set the encodings of the candidate at an index for the layers of a level.</span>
+
+<span class="sd">        :param layers: Layers of the level.</span>
+<span class="sd">        :param initial_min_max: Initial (min, max) per layer name.</span>
+<span class="sd">        :param candidate_index: Index of candidate</span>
+<span class="sd">        """</span>
+        <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
+            <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span> <span class="o">=</span> <span class="n">initial_min_max</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span>
+            <span class="n">cand_min</span><span class="p">,</span> <span class="n">cand_max</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_candidate</span><span class="p">(</span>
+                <span class="n">candidate_index</span><span class="p">,</span> <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span>
+            <span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_compute_encoding_from_candidate</span><span class="p">(</span><span class="n">layer</span><span class="p">,</span> <span class="n">cand_min</span><span class="p">,</span> <span class="n">cand_max</span><span class="p">)</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">_freeze_encodings</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">layer</span><span class="p">:</span> <span class="n">SeqMseLayer</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Freezes the encoding after the node is optimized</span>
@@ -1042,11 +1135,19 @@
         <span class="n">sqnr_db</span> <span class="o">=</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">torch</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="n">sqnr</span><span class="p">)</span>
         <span class="k">return</span> <span class="o">-</span><span class="n">sqnr_db</span>
 
+    <span class="c1"># Losses measured on the layer outputs</span>
+    <span class="n">_OUTPUT_LOSSES</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"mse"</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">mse_loss</span><span class="p">,</span>
+        <span class="s2">"l1"</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">l1_loss</span><span class="p">,</span>
+        <span class="s2">"sqnr"</span><span class="p">:</span> <span class="n">neg_sqnr</span><span class="p">,</span>
+    <span class="p">}</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">_compute_recon_loss</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">fp_outputs</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">,</span>
         <span class="n">sim_outputs</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">,</span>
         <span class="n">layer</span><span class="p">:</span> <span class="n">SeqMseLayer</span><span class="p">,</span>
+        <span class="n">loss_fn</span><span class="p">:</span> <span class="n">Callable</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Compute reconstruction loss and return the sum by reducing over all the dimensions except last channel dimension.</span>
@@ -1054,20 +1155,11 @@
 <span class="sd">        :param fp_outputs: fp_outputs (X^W)</span>
 <span class="sd">        :param sim_outputs: sim_outputs (X^W^)</span>
 <span class="sd">        :param layer: Layer the outputs are of</span>
+<span class="sd">        :param loss_fn: Elementwise loss function</span>
 <span class="sd">        :return: loss</span>
 <span class="sd">        """</span>
         <span class="n">xqwq</span> <span class="o">=</span> <span class="n">sim_outputs</span>
         <span class="n">xqw</span> <span class="o">=</span> <span class="n">fp_outputs</span>
-
-        <span class="n">loss_fn_map</span> <span class="o">=</span> <span class="p">{</span>
-            <span class="s2">"mse"</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">mse_loss</span><span class="p">,</span>
-            <span class="s2">"l1"</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">l1_loss</span><span class="p">,</span>
-            <span class="s2">"sqnr"</span><span class="p">:</span> <span class="n">SequentialMse</span><span class="o">.</span><span class="n">neg_sqnr</span><span class="p">,</span>
-        <span class="p">}</span>
-        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">loss_fn_map</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Invalid loss function: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-
-        <span class="n">loss_fn</span> <span class="o">=</span> <span class="n">loss_fn_map</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span><span class="p">]</span>
 
         <span class="n">weight_name</span> <span class="o">=</span> <span class="n">get_weight_name</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="p">)</span>
         <span class="n">quantizer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">sim</span><span class="o">.</span><span class="n">qc_quantize_op_dict</span><span class="p">[</span><span class="n">weight_name</span><span class="p">]</span>
@@ -1125,20 +1217,237 @@
 <span class="sd">        :param sim_inputs: Input name -&gt; its array per calibration sample, for every input of</span>
 <span class="sd">            the nodes.</span>
 <span class="sd">        """</span>
+        <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"build"</span><span class="p">)</span>
 
-        <span class="k">def</span><span class="w"> </span><span class="nf">_set_candidates</span><span class="p">(</span><span class="n">candidate_index</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
-<span class="w">            </span><span class="sd">"""</span>
-<span class="sd">            Helper function to set candidate based on index for ops at same level.</span>
-<span class="sd">            Internally computes the encoding using candidate min and candidate max</span>
+        <span class="c1"># Cache the initial min and max values</span>
+        <span class="n">initial_min_max</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
+            <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_min_and_max_for_candidate_selection</span><span class="p">(</span>
+                <span class="n">layer</span>
+            <span class="p">)</span>
+            <span class="n">initial_min_max</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span><span class="p">)</span>
+        <span class="c1"># For now, we only expose "symqt" input symmetry.</span>
+        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">inp_symmetry</span> <span class="o">==</span> <span class="s2">"symqt"</span><span class="p">,</span> <span class="p">(</span>
+            <span class="s2">"Only symmetric quantsim inputs ('symqt') are supported."</span>
+        <span class="p">)</span>
+        <span class="n">total_loss</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_candidate_losses</span><span class="p">(</span>
+            <span class="n">layers</span><span class="p">,</span> <span class="n">initial_min_max</span><span class="p">,</span> <span class="n">sim_inputs</span><span class="p">,</span> <span class="n">progress</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_select_and_freeze</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span> <span class="n">total_loss</span><span class="p">,</span> <span class="n">initial_min_max</span><span class="p">,</span> <span class="n">progress</span><span class="p">)</span>
 
-<span class="sd">            :param candidate_index: Index of candidate</span>
-<span class="sd">            """</span>
-            <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
-                <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span> <span class="o">=</span> <span class="n">initial_min_max</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span>
-                <span class="n">cand_min</span><span class="p">,</span> <span class="n">cand_max</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_candidate</span><span class="p">(</span>
-                    <span class="n">candidate_index</span><span class="p">,</span> <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">_candidate_losses</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">layers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">SeqMseLayer</span><span class="p">],</span>
+        <span class="n">initial_min_max</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">sim_inputs</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">progress</span><span class="p">:</span> <span class="n">SeqMseProgress</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Compute the loss of every candidate with the method params.loss_fn selects.</span>
+
+<span class="sd">        :param layers: Layers of the level.</span>
+<span class="sd">        :param initial_min_max: Initial (min, max) per layer name.</span>
+<span class="sd">        :param sim_inputs: Input name -&gt; its array per calibration sample, for every input of</span>
+<span class="sd">            the nodes.</span>
+<span class="sd">        :param progress: Progress report of the run this group belongs to.</span>
+<span class="sd">        :return: Loss of each candidate, in candidate order, per layer name.</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_OUTPUT_LOSSES</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_candidate_losses_by_inference</span><span class="p">(</span>
+                <span class="n">layers</span><span class="p">,</span>
+                <span class="n">initial_min_max</span><span class="p">,</span>
+                <span class="n">sim_inputs</span><span class="p">,</span>
+                <span class="n">progress</span><span class="p">,</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_OUTPUT_LOSSES</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">loss_fn</span><span class="p">],</span>
+            <span class="p">)</span>
+
+        <span class="n">hessian_layers</span><span class="p">,</span> <span class="n">fallback_layers</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
+            <span class="n">reason</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_hessian_unsupported_reason</span><span class="p">(</span><span class="n">layer</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">reason</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">hessian_layers</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">layer</span><span class="p">)</span>
+                <span class="k">continue</span>
+            <span class="n">fallback_layers</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">layer</span><span class="p">)</span>
+            <span class="n">progress</span><span class="o">.</span><span class="n">notice_once</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"hessian fallback: </span><span class="si">{</span><span class="n">reason</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+                <span class="s2">"SeqMSE: ops with </span><span class="si">%s</span><span class="s2"> are scored with the mse loss on their outputs instead of "</span>
+                <span class="s2">"the hessian loss (first one: </span><span class="si">%s</span><span class="s2">)"</span><span class="p">,</span>
+                <span class="n">reason</span><span class="p">,</span>
+                <span class="n">display_name</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="p">),</span>
+            <span class="p">)</span>
+        <span class="n">total_loss</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="k">if</span> <span class="n">fallback_layers</span><span class="p">:</span>
+            <span class="c1"># Every input given is bound to the subgraph, which reads only these layers' inputs</span>
+            <span class="n">fallback_inputs</span> <span class="o">=</span> <span class="p">{</span>
+                <span class="n">layer</span><span class="o">.</span><span class="n">op_input_names</span><span class="p">[</span><span class="mi">0</span><span class="p">]:</span> <span class="n">sim_inputs</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">op_input_names</span><span class="p">[</span><span class="mi">0</span><span class="p">]]</span>
+                <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">fallback_layers</span>
+            <span class="p">}</span>
+            <span class="n">total_loss</span><span class="o">.</span><span class="n">update</span><span class="p">(</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_candidate_losses_by_inference</span><span class="p">(</span>
+                    <span class="n">fallback_layers</span><span class="p">,</span>
+                    <span class="n">initial_min_max</span><span class="p">,</span>
+                    <span class="n">fallback_inputs</span><span class="p">,</span>
+                    <span class="n">progress</span><span class="p">,</span>
+                    <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">mse_loss</span><span class="p">,</span>
                 <span class="p">)</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">_compute_encoding_from_candidate</span><span class="p">(</span><span class="n">layer</span><span class="p">,</span> <span class="n">cand_min</span><span class="p">,</span> <span class="n">cand_max</span><span class="p">)</span>
+            <span class="p">)</span>
+        <span class="k">if</span> <span class="n">hessian_layers</span><span class="p">:</span>
+            <span class="n">total_loss</span><span class="o">.</span><span class="n">update</span><span class="p">(</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_candidate_losses_by_hessian</span><span class="p">(</span>
+                    <span class="n">hessian_layers</span><span class="p">,</span> <span class="n">initial_min_max</span><span class="p">,</span> <span class="n">sim_inputs</span><span class="p">,</span> <span class="n">progress</span>
+                <span class="p">)</span>
+            <span class="p">)</span>
+        <span class="k">return</span> <span class="n">total_loss</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_hessian_unsupported_reason</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">layer</span><span class="p">:</span> <span class="n">SeqMseLayer</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Why the hessian loss cannot be computed for a layer.</span>
+
+<span class="sd">        The hessian loss requires the layer output to be its cached input multiplied by its</span>
+<span class="sd">        weight, with one input vector per output pixel or token.</span>
+
+<span class="sd">        :param layer: Layer to check</span>
+<span class="sd">        :return: Description of the unsupported property, or None if the layer is supported</span>
+<span class="sd">        """</span>
+        <span class="n">node</span> <span class="o">=</span> <span class="n">layer</span><span class="o">.</span><span class="n">node</span>
+        <span class="n">weight</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">get_weight_value</span><span class="p">(</span><span class="n">node</span><span class="p">)</span>
+        <span class="n">quantizer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">sim</span><span class="o">.</span><span class="n">qc_quantize_op_dict</span><span class="p">[</span><span class="n">weight</span><span class="o">.</span><span class="n">name</span><span class="p">]</span>
+
+        <span class="c1"># A disabled quantizer leaves the weight of the sim unquantized, which quantizing the</span>
+        <span class="c1"># weight directly would not reflect.</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">enabled</span><span class="p">:</span>
+            <span class="k">return</span> <span class="s2">"a disabled weight quantizer"</span>
+
+        <span class="c1"># The Hessian is built from the first cached input, which must be the one multiplied</span>
+        <span class="c1"># with the weight. It is not for e.g. a Gemm with a constant A and a dynamic bias.</span>
+        <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">inputs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">name</span> <span class="o">!=</span> <span class="n">layer</span><span class="o">.</span><span class="n">op_input_names</span><span class="p">[</span><span class="mi">0</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="s2">"an input that is not cached as is"</span>
+
+        <span class="n">weight_shape</span> <span class="o">=</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">tensor_quantizer_params</span><span class="o">.</span><span class="n">tensor_shape</span>
+        <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">op_type</span> <span class="o">==</span> <span class="s2">"Conv"</span><span class="p">:</span>
+            <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">dim</span> <span class="o">!=</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">dim</span> <span class="ow">in</span> <span class="n">weight_shape</span><span class="p">[</span><span class="mi">2</span><span class="p">:]):</span>
+                <span class="k">return</span> <span class="s2">"a kernel larger than 1x1"</span>
+            <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_int</span><span class="p">(</span><span class="s2">"group"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">:</span>
+                <span class="k">return</span> <span class="s2">"groups"</span>
+            <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_string</span><span class="p">(</span><span class="s2">"auto_pad"</span><span class="p">,</span> <span class="s2">"NOTSET"</span><span class="p">)</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span>
+                <span class="s2">"NOTSET"</span><span class="p">,</span>
+                <span class="s2">"VALID"</span><span class="p">,</span>
+            <span class="p">):</span>
+                <span class="k">return</span> <span class="s2">"auto_pad"</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">weight_shape</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">2</span><span class="p">:</span>
+                <span class="k">return</span> <span class="s2">"a weight that is not a matrix"</span>
+            <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">op_type</span> <span class="o">==</span> <span class="s2">"Gemm"</span> <span class="ow">and</span> <span class="n">node</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_int</span><span class="p">(</span><span class="s2">"transA"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">return</span> <span class="s2">"transA"</span>
+            <span class="k">if</span> <span class="n">weight</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">node</span><span class="o">.</span><span class="n">inputs</span><span class="p">[</span><span class="mi">1</span><span class="p">]:</span>
+                <span class="n">transpose</span> <span class="o">=</span> <span class="n">node</span><span class="o">.</span><span class="n">inputs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">producer</span><span class="p">()</span>
+                <span class="k">if</span> <span class="nb">list</span><span class="p">(</span><span class="n">transpose</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_ints</span><span class="p">(</span><span class="s2">"perm"</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]))</span> <span class="o">!=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]:</span>
+                    <span class="k">return</span> <span class="s2">"a weight transposed with a perm other than [1, 0]"</span>
+
+        <span class="c1"># The Hessian of a block covers the input channels of the block</span>
+        <span class="n">block_size</span> <span class="o">=</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">quant_info</span><span class="o">.</span><span class="n">blockSize</span>
+        <span class="n">block_axis</span> <span class="o">=</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">quant_info</span><span class="o">.</span><span class="n">blockAxis</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">weight_shape</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">block_size</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">block_axis</span> <span class="o">!=</span> <span class="n">_input_channel_axis</span><span class="p">(</span><span class="n">node</span><span class="p">):</span>
+            <span class="k">return</span> <span class="s2">"blocks that are not along the input channels"</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_candidate_losses_by_hessian</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">layers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">SeqMseLayer</span><span class="p">],</span>
+        <span class="n">initial_min_max</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">sim_inputs</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">progress</span><span class="p">:</span> <span class="n">SeqMseProgress</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Compute the loss of every candidate as dW H dW^T, where dW is the error of the</span>
+<span class="sd">        candidate-quantized weight and H is the Hessian of the layer input, built once from the</span>
+<span class="sd">        cached inputs. This equals the mse loss on the layer outputs (up to Gemm's alpha^2, the</span>
+<span class="sd">        same for every candidate), without running the layers.</span>
+
+<span class="sd">        :param layers: Layers of the level that the hessian loss supports.</span>
+<span class="sd">        :param initial_min_max: Initial (min, max) per layer name.</span>
+<span class="sd">        :param sim_inputs: Input name -&gt; its array per calibration sample, for every input of</span>
+<span class="sd">            the nodes.</span>
+<span class="sd">        :param progress: Progress report of the run this group belongs to.</span>
+<span class="sd">        :return: Loss of each candidate, in candidate order, per layer name. The loss has the</span>
+<span class="sd">            same layout as the one computed on the layer outputs.</span>
+<span class="sd">        """</span>
+        <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"build"</span><span class="p">)</span>
+        <span class="c1"># The sim's own quantizers of the weights, run in a session of their own, give exactly</span>
+        <span class="c1"># the weights the sim computes with, on the device it runs on.</span>
+        <span class="n">quantized_names</span> <span class="o">=</span> <span class="p">[</span>
+            <span class="n">_weight_quantizer_output</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_ir_model</span><span class="o">.</span><span class="n">graph</span><span class="p">,</span> <span class="n">get_weight_name</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span>
+        <span class="p">]</span>
+        <span class="n">subgraph_path</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_split_onnx_graph</span><span class="p">([],</span> <span class="n">quantized_names</span><span class="p">)</span>
+        <span class="n">total_loss</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span>
+        <span class="k">with</span> <span class="bp">self</span><span class="o">.</span><span class="n">_create_session</span><span class="p">(</span><span class="n">subgraph_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">session</span><span class="p">:</span>
+            <span class="n">device</span> <span class="o">=</span> <span class="n">get_torch_device</span><span class="p">(</span><span class="n">session</span><span class="p">)</span>
+            <span class="n">binding</span> <span class="o">=</span> <span class="n">session</span><span class="o">.</span><span class="n">io_binding</span><span class="p">()</span>
+            <span class="n">hessian_layers</span><span class="p">,</span> <span class="n">hessians</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">{}</span>
+            <span class="k">for</span> <span class="n">layer</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span> <span class="n">quantized_names</span><span class="p">):</span>
+                <span class="n">quantizer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">sim</span><span class="o">.</span><span class="n">qc_quantize_op_dict</span><span class="p">[</span><span class="n">get_weight_name</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="p">)]</span>
+                <span class="n">hessian_layer</span> <span class="o">=</span> <span class="n">_HessianLayer</span><span class="p">(</span><span class="n">layer</span><span class="p">,</span> <span class="n">quantizer</span><span class="p">,</span> <span class="n">device</span><span class="p">)</span>
+                <span class="n">hessian_layers</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">hessian_layer</span><span class="p">)</span>
+                <span class="n">binding</span><span class="o">.</span><span class="n">bind_output</span><span class="p">(</span>
+                    <span class="n">name</span><span class="o">=</span><span class="n">name</span><span class="p">,</span>
+                    <span class="n">device_type</span><span class="o">=</span><span class="n">device</span><span class="o">.</span><span class="n">type</span><span class="p">,</span>
+                    <span class="n">device_id</span><span class="o">=</span><span class="n">device</span><span class="o">.</span><span class="n">index</span> <span class="ow">or</span> <span class="mi">0</span><span class="p">,</span>
+                    <span class="n">element_type</span><span class="o">=</span><span class="n">_onnx_element_type</span><span class="p">(</span><span class="n">hessian_layer</span><span class="o">.</span><span class="n">weight_dtype</span><span class="p">),</span>
+                    <span class="n">shape</span><span class="o">=</span><span class="n">hessian_layer</span><span class="o">.</span><span class="n">quantized</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span>
+                    <span class="n">buffer_ptr</span><span class="o">=</span><span class="n">hessian_layer</span><span class="o">.</span><span class="n">quantized</span><span class="o">.</span><span class="n">data_ptr</span><span class="p">(),</span>
+                <span class="p">)</span>
+
+                <span class="c1"># Layers reading the same input in the same way (e.g. q/k/v) share one Hessian</span>
+                <span class="n">key</span> <span class="o">=</span> <span class="n">hessian_layer</span><span class="o">.</span><span class="n">hessian_key</span>
+                <span class="k">if</span> <span class="n">key</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">hessians</span><span class="p">:</span>
+                    <span class="n">input_name</span><span class="p">,</span> <span class="n">strides</span><span class="p">,</span> <span class="n">pads</span><span class="p">,</span> <span class="n">block_size</span> <span class="o">=</span> <span class="n">key</span>
+                    <span class="n">c_in</span> <span class="o">=</span> <span class="n">hessian_layer</span><span class="o">.</span><span class="n">weight_matrix</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+                    <span class="n">hessians</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="n">zeros_hessian</span><span class="p">(</span><span class="n">c_in</span><span class="p">,</span> <span class="n">block_size</span><span class="p">,</span> <span class="n">device</span><span class="p">)</span>
+                    <span class="c1"># Each sample is moved in its own dtype and converted on the device</span>
+                    <span class="k">for</span> <span class="n">sample</span> <span class="ow">in</span> <span class="n">sim_inputs</span><span class="p">[</span><span class="n">input_name</span><span class="p">]:</span>
+                        <span class="n">inp</span> <span class="o">=</span> <span class="n">_numpy_to_torch</span><span class="p">(</span><span class="n">sample</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+                        <span class="n">accumulate_hessian</span><span class="p">(</span>
+                            <span class="n">hessians</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="n">input_as_rows</span><span class="p">(</span><span class="n">inp</span><span class="p">,</span> <span class="n">strides</span><span class="p">,</span> <span class="n">pads</span><span class="p">)</span>
+                        <span class="p">)</span>
+                <span class="n">hessian_layer</span><span class="o">.</span><span class="n">hessian</span> <span class="o">=</span> <span class="n">hessians</span><span class="p">[</span><span class="n">key</span><span class="p">]</span>
+            <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"search"</span><span class="p">)</span>
+            <span class="k">for</span> <span class="n">candidate_index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">num_candidates</span><span class="p">):</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_set_candidates</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span> <span class="n">initial_min_max</span><span class="p">,</span> <span class="n">candidate_index</span><span class="p">)</span>
+                <span class="n">session</span><span class="o">.</span><span class="n">run_with_iobinding</span><span class="p">(</span><span class="n">binding</span><span class="p">)</span>
+
+                <span class="k">for</span> <span class="n">layer</span><span class="p">,</span> <span class="n">hessian_layer</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span> <span class="n">hessian_layers</span><span class="p">):</span>
+                    <span class="n">loss</span> <span class="o">=</span> <span class="n">hessian_layer</span><span class="o">.</span><span class="n">loss</span><span class="p">()</span>
+                    <span class="n">total_loss</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">loss</span><span class="p">)</span>
+
+                <span class="c1"># The losses run on the torch stream and the quantizers on the ORT one, so</span>
+                <span class="c1"># the losses must finish before the next run overwrites the weights they read</span>
+                <span class="k">if</span> <span class="n">device</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s2">"cuda"</span><span class="p">:</span>
+                    <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">synchronize</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+                <span class="n">_logger</span><span class="o">.</span><span class="n">debug</span><span class="p">(</span><span class="s2">"Finished candidate </span><span class="si">%d</span><span class="s2">"</span><span class="p">,</span> <span class="n">candidate_index</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">total_loss</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_candidate_losses_by_inference</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">layers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">SeqMseLayer</span><span class="p">],</span>
+        <span class="n">initial_min_max</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">sim_inputs</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">progress</span><span class="p">:</span> <span class="n">SeqMseProgress</span><span class="p">,</span>
+        <span class="n">loss_fn</span><span class="p">:</span> <span class="n">Callable</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Compute the reconstruction loss of every candidate by running the subgraph of the</span>
+<span class="sd">        layers with full-precision and with candidate-quantized weights.</span>
+
+<span class="sd">        :param layers: Layers of the level.</span>
+<span class="sd">        :param initial_min_max: Initial (min, max) per layer name.</span>
+<span class="sd">        :param sim_inputs: Input name -&gt; its array per calibration sample, for every input of</span>
+<span class="sd">            the nodes.</span>
+<span class="sd">        :param progress: Progress report of the run this group belongs to.</span>
+<span class="sd">        :param loss_fn: Elementwise loss function applied to the fp and sim outputs.</span>
+<span class="sd">        :return: Loss of each candidate, in candidate order, per layer name.</span>
+<span class="sd">        """</span>
 
         <span class="k">def</span><span class="w"> </span><span class="nf">_compute_loss</span><span class="p">(</span>
             <span class="n">all_fp_outputs</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">],</span> <span class="n">all_sim_outputs</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]</span>
@@ -1153,7 +1462,7 @@
 
             <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">layers</span><span class="p">):</span>
                 <span class="n">loss</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_compute_recon_loss</span><span class="p">(</span>
-                    <span class="n">all_fp_outputs</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">all_sim_outputs</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">layer</span>
+                    <span class="n">all_fp_outputs</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">all_sim_outputs</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">layer</span><span class="p">,</span> <span class="n">loss_fn</span>
                 <span class="p">)</span>
                 <span class="n">candidate_loss</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">loss</span>
 
@@ -1175,22 +1484,7 @@
             <span class="n">subgraph_inputs</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">subgraph_inputs</span><span class="p">))</span>
             <span class="k">return</span> <span class="n">subgraph_inputs</span><span class="p">,</span> <span class="n">subgraph_outputs</span>
 
-        <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"build"</span><span class="p">)</span>
-
-        <span class="c1"># Cache the initial min and max values</span>
-        <span class="n">initial_min_max</span> <span class="o">=</span> <span class="p">{}</span>
-        <span class="k">for</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
-            <span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_min_and_max_for_candidate_selection</span><span class="p">(</span>
-                <span class="n">layer</span>
-            <span class="p">)</span>
-            <span class="n">initial_min_max</span><span class="p">[</span><span class="n">layer</span><span class="o">.</span><span class="n">node</span><span class="o">.</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">init_min_val</span><span class="p">,</span> <span class="n">init_max_val</span><span class="p">)</span>
-
         <span class="n">subgraph_inp_names</span><span class="p">,</span> <span class="n">subgraph_outs_names</span> <span class="o">=</span> <span class="n">_get_layer_io_names</span><span class="p">(</span><span class="n">layers</span><span class="p">)</span>
-
-        <span class="c1"># For now, we only expose "symqt" input symmetry.</span>
-        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">inp_symmetry</span> <span class="o">==</span> <span class="s2">"symqt"</span><span class="p">,</span> <span class="p">(</span>
-            <span class="s2">"Only symmetric quantsim inputs ('symqt') are supported."</span>
-        <span class="p">)</span>
         <span class="n">subgraph_path</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_split_onnx_graph</span><span class="p">(</span><span class="n">subgraph_inp_names</span><span class="p">,</span> <span class="n">subgraph_outs_names</span><span class="p">)</span>
         <span class="n">subgraph_model</span> <span class="o">=</span> <span class="n">onnx</span><span class="o">.</span><span class="n">load_model</span><span class="p">(</span><span class="n">subgraph_path</span><span class="p">,</span> <span class="n">load_external_data</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 
@@ -1247,7 +1541,7 @@
 
             <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"search"</span><span class="p">)</span>
             <span class="k">for</span> <span class="n">candidate_index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">num_candidates</span><span class="p">):</span>
-                <span class="n">_set_candidates</span><span class="p">(</span><span class="n">candidate_index</span><span class="p">)</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_set_candidates</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span> <span class="n">initial_min_max</span><span class="p">,</span> <span class="n">candidate_index</span><span class="p">)</span>
 
                 <span class="c1"># Initialize per layer loss accumulator</span>
                 <span class="n">accumulated_loss</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="mi">0</span><span class="p">)</span>
@@ -1316,6 +1610,24 @@
 
         <span class="k">del</span> <span class="n">sim_inputs</span>
 
+        <span class="k">return</span> <span class="n">total_loss</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_select_and_freeze</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">layers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">SeqMseLayer</span><span class="p">],</span>
+        <span class="n">total_loss</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]],</span>
+        <span class="n">initial_min_max</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]],</span>
+        <span class="n">progress</span><span class="p">:</span> <span class="n">SeqMseProgress</span><span class="p">,</span>
+    <span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Pick the candidate with the lowest loss for each channel/block, then compute and freeze</span>
+<span class="sd">        the corresponding parameter encodings.</span>
+
+<span class="sd">        :param layers: Layers of the level.</span>
+<span class="sd">        :param total_loss: Loss of each candidate, in candidate order, per layer name.</span>
+<span class="sd">        :param initial_min_max: Initial (min, max) per layer name.</span>
+<span class="sd">        :param progress: Progress report of the run this group belongs to.</span>
+<span class="sd">        """</span>
         <span class="n">progress</span><span class="o">.</span><span class="n">start_phase</span><span class="p">(</span><span class="s2">"finalize"</span><span class="p">)</span>
         <span class="n">results</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="c1"># Postprocessing (not vectorized)</span>
@@ -1633,6 +1945,98 @@
             <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Subgraph contains no conv or linear ops."</span><span class="p">)</span>
 
 
+<span class="k">class</span><span class="w"> </span><span class="nc">_HessianLayer</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What the hessian loss needs about a layer it supports."""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">layer</span><span class="p">:</span> <span class="n">SeqMseLayer</span><span class="p">,</span> <span class="n">quantizer</span><span class="p">:</span> <span class="n">QcQuantizeOp</span><span class="p">,</span> <span class="n">device</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">device</span>
+    <span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        :param layer: Layer supported by the hessian loss</span>
+<span class="sd">        :param quantizer: Quantizer of the weight of the layer</span>
+<span class="sd">        :param device: Device to compute the loss on</span>
+<span class="sd">        """</span>
+        <span class="n">node</span> <span class="o">=</span> <span class="n">layer</span><span class="o">.</span><span class="n">node</span>
+        <span class="n">weight_value</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">get_weight_value</span><span class="p">(</span><span class="n">node</span><span class="p">)</span>
+        <span class="c1"># The sim's graph shares its tensors with the sim's model, which the quantizer quantizes</span>
+        <span class="n">weight</span> <span class="o">=</span> <span class="n">static_tensor</span><span class="p">(</span><span class="n">weight_value</span><span class="p">)</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+        <span class="n">block_size</span> <span class="o">=</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">quant_info</span><span class="o">.</span><span class="n">blockSize</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">weight_dtype</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">dtype</span>
+        <span class="c1"># Every run of the quantizer writes the quantized weight into this tensor</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">quantized</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span>
+            <span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">map_np_dtype_to_torch</span><span class="p">(</span><span class="n">weight</span><span class="o">.</span><span class="n">dtype</span><span class="p">),</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">channel_axis</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">_input_channel_axis</span><span class="p">(</span><span class="n">node</span><span class="p">)</span>
+        <span class="c1"># (C_out, C_in) in float32</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">weight_matrix</span> <span class="o">=</span> <span class="n">weight_as_matrix</span><span class="p">(</span>
+            <span class="n">torch</span><span class="o">.</span><span class="n">from_numpy</span><span class="p">(</span><span class="n">weight</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">))</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">),</span> <span class="bp">self</span><span class="o">.</span><span class="n">channel_axis</span>
+        <span class="p">)</span>
+        <span class="c1"># The loss on the outputs follows the layout of the weight encodings</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">transpose_loss</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">block_size</span> <span class="o">&gt;</span> <span class="mi">0</span>
+            <span class="ow">and</span> <span class="n">quantizer</span><span class="o">.</span><span class="n">quant_info</span><span class="o">.</span><span class="n">blockAxis</span> <span class="o">%</span> <span class="n">weight</span><span class="o">.</span><span class="n">ndim</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">channel_axis</span>
+        <span class="p">)</span>
+        <span class="n">strides</span> <span class="o">=</span> <span class="n">pads</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">op_type</span> <span class="o">==</span> <span class="s2">"Conv"</span><span class="p">:</span>
+            <span class="n">num_spatial</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">ndim</span> <span class="o">-</span> <span class="mi">2</span>
+            <span class="n">strides</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_ints</span><span class="p">(</span><span class="s2">"strides"</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">num_spatial</span><span class="p">))</span>
+            <span class="n">pads</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">attributes</span><span class="o">.</span><span class="n">get_ints</span><span class="p">(</span><span class="s2">"pads"</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">num_spatial</span><span class="p">))</span>
+        <span class="c1"># Identifies the Hessian of the layer input</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">hessian_key</span> <span class="o">=</span> <span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">op_input_names</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">strides</span><span class="p">,</span> <span class="n">pads</span><span class="p">,</span> <span class="n">block_size</span><span class="p">)</span>
+        <span class="c1"># Hessian of the layer input, set once it is built</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">hessian</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">loss</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Loss of the candidate weight that the last run of the quantizer wrote into</span>
+<span class="sd">        self.quantized.</span>
+
+<span class="sd">        :return: Loss per output channel (C_out,), or per block (C_out, num_blocks), transposed</span>
+<span class="sd">            if the weight encodings are laid out (num_blocks, C_out)</span>
+<span class="sd">        """</span>
+        <span class="n">weight_error</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">weight_as_matrix</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">quantized</span><span class="o">.</span><span class="n">float</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">channel_axis</span><span class="p">)</span>
+            <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">weight_matrix</span>
+        <span class="p">)</span>
+        <span class="c1"># Gemm scales the output error by alpha. That scales the loss of every candidate the</span>
+        <span class="c1"># same, so it does not change which one is chosen and is left out.</span>
+        <span class="n">loss</span> <span class="o">=</span> <span class="n">hessian_loss</span><span class="p">(</span><span class="n">weight_error</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">hessian</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">loss</span><span class="o">.</span><span class="n">T</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">transpose_loss</span> <span class="k">else</span> <span class="n">loss</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_weight_quantizer_output</span><span class="p">(</span><span class="n">graph</span><span class="p">:</span> <span class="n">onnx_ir</span><span class="o">.</span><span class="n">Graph</span><span class="p">,</span> <span class="n">weight_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Name of the output of the quantizer of a weight in a graph with quantizers. The output is</span>
+<span class="sd">    given the dtype of the weight if it has none, which a graph output needs.</span>
+
+<span class="sd">    :param graph: Graph with quantizers, e.g. the sim's model</span>
+<span class="sd">    :param weight_name: Name of the weight</span>
+<span class="sd">    :return: Name of the quantized weight</span>
+<span class="sd">    """</span>
+    <span class="n">weight</span> <span class="o">=</span> <span class="n">graph</span><span class="o">.</span><span class="n">initializers</span><span class="p">[</span><span class="n">weight_name</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">consumer</span> <span class="ow">in</span> <span class="n">weight</span><span class="o">.</span><span class="n">consumers</span><span class="p">():</span>
+        <span class="k">if</span> <span class="n">consumer</span><span class="o">.</span><span class="n">op_type</span> <span class="o">==</span> <span class="s2">"QcQuantizeOp"</span><span class="p">:</span>
+            <span class="n">output</span> <span class="o">=</span> <span class="n">consumer</span><span class="o">.</span><span class="n">outputs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+            <span class="k">if</span> <span class="n">output</span><span class="o">.</span><span class="n">dtype</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">output</span><span class="o">.</span><span class="n">dtype</span> <span class="o">=</span> <span class="n">weight</span><span class="o">.</span><span class="n">dtype</span>
+            <span class="k">return</span> <span class="n">output</span><span class="o">.</span><span class="n">name</span>
+    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"No quantizer found for weight </span><span class="si">{</span><span class="n">weight_name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_input_channel_axis</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">onnx_ir</span><span class="o">.</span><span class="n">Node</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Axis of the input channels in the stored weight layout of a MatMul, Gemm or Conv.</span>
+
+<span class="sd">    :param node: Node with a weight</span>
+<span class="sd">    :return: 1 for a Conv weight and a weight stored as (C_out, C_in), else 0</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">op_type</span> <span class="o">==</span> <span class="s2">"Conv"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">1</span>
+    <span class="n">_</span><span class="p">,</span> <span class="n">is_transposed</span> <span class="o">=</span> <span class="n">get_weight_value</span><span class="p">(</span><span class="n">node</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">is_transposed</span> <span class="k">else</span> <span class="mi">0</span>
+
+
 <span class="k">def</span><span class="w"> </span><span class="nf">_sim_nodes</span><span class="p">(</span><span class="n">sim</span><span class="p">:</span> <span class="n">QuantizationSimModel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">onnx_ir</span><span class="o">.</span><span class="n">Node</span><span class="p">]:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    The nodes of the sim's model from before quantizers were inserted, which are named like its</span>
@@ -1640,7 +2044,7 @@
 <span class="sd">    """</span>
     <span class="c1"># pylint: disable=protected-access</span>
     <span class="n">graphs</span> <span class="o">=</span> <span class="n">_iterate_graphs_recursive_ir</span><span class="p">(</span>
-        <span class="n">sim</span><span class="o">.</span><span class="n">_ir_model</span><span class="o">.</span><span class="n">graph</span><span class="p">,</span> <span class="n">include_if</span><span class="o">=</span><span class="n">sim</span><span class="o">.</span><span class="n">_quantize_subgraphs</span>
+        <span class="n">sim</span><span class="o">.</span><span class="n">connected_graph</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">graph</span><span class="p">,</span> <span class="n">include_if</span><span class="o">=</span><span class="n">sim</span><span class="o">.</span><span class="n">_quantize_subgraphs</span>
     <span class="p">)</span>
     <span class="k">return</span> <span class="p">[</span><span class="n">node</span> <span class="k">for</span> <span class="n">graph</span> <span class="ow">in</span> <span class="n">graphs</span> <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">graph</span><span class="p">]</span>
 
@@ -1959,23 +2363,29 @@
 
                 </div>
             </article>
-            
+            <div data-pagefind-ignore>
 
-                <div data-pagefind-ignore>
-
-                    <footer class="mt-10 border-t border-lumina-border pt-6">
-    
-    
-    
-    
-    
-    
-</footer>
-
-                </div>
+                
 
 
-            
+
+    <footer class="lumina-page-footer">
+        
+        
+            <div class="lumina-page-meta">
+                
+                
+                    <p class="lumina-page-meta-copyright">
+                        © Qualcomm Technologies, Inc. and/or its subsidiaries
+                    </p>
+                
+                
+            </div>
+        
+    </footer>
+
+
+            </div>
         </main>
         
             <aside id="lumina-toc">
