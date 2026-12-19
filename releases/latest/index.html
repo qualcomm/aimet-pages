@@ -25,7 +25,7 @@
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <script defer="defer" src="_static/aimet-landing.js?v=b6b57cbe"></script>
-    <script defer="defer" src="_static/lumina.js?v=e2131e30"></script>
+    <script defer="defer" src="_static/lumina.js?v=58feaad5"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/index.html" />
     <link rel="icon" href="_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="genindex.html" />
@@ -149,7 +149,7 @@
                     
                         <a href="versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.46.0</a>
+                           title="See other versions">v2.47.0</a>
                     
                 </span>
             
@@ -315,7 +315,7 @@
 </div>
 <div class="aimet-hero docutils container">
 <div class="aimet-hero-text docutils container">
-<p class="aimet-eyebrow">AI Model Efficiency Toolkit · v2.46.0</p>
+<p class="aimet-eyebrow">AI Model Efficiency Toolkit · v2.47.0</p>
 <p class="aimet-lead">AIMET reduces compute load and memory footprint so deep learning models run faster on
 edge devices like phones and laptops. Post-training and fine-tuning techniques keep
 accuracy loss to a minimum.</p>
@@ -530,7 +530,7 @@ Release notes</div>
                        data-search-result
                        class="flex flex-col gap-1 rounded-lg px-3 py-2.5 no-underline transition-colors focus-visible:outline-2 focus-visible:outline-lumina-accent"
                        :class="[index === selectedIndex ? 'bg-lumina-accent-light text-lumina-accent' : 'hover:bg-lumina-bg-secondary text-lumina-text', result.isHeading ? 'ms-4 border-s border-lumina-border' : 'mt-1']"
-                       @click="rememberQuery()"
+                       @click="rememberQuery(result.url, $event)"
                        @mouseenter="selectedIndex = index"
                        @focus="selectedIndex = index">
                         <template x-if="result.breadcrumb">
