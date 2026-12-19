@@ -22,7 +22,7 @@
     <script defer="defer" src="_static/copybutton.js?v=f281be69"></script>
     <script defer="defer" data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-    <script defer="defer" src="_static/lumina.js?v=e2131e30"></script>
+    <script defer="defer" src="_static/lumina.js?v=58feaad5"></script>
     <link rel="canonical" href="https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html" />
     <link rel="icon" href="_static/ai-hub-workbench-icon.png"/>
     <link rel="index" title="Index" href="genindex.html" />
@@ -38,12 +38,12 @@
     
     
         
-        <meta name="description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
+        <meta name="description" content="Support hybrid (NemotronH) LLM stacks in analyze_llm_topology, SpinQuant R1 and AdaScale (64a6e1f, 1958cb9)">
         
         <meta name="theme-color" content="#2A2AEA">
         <meta property="og:title" content="Release notes">
         
-            <meta property="og:description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
+            <meta property="og:description" content="Support hybrid (NemotronH) LLM stacks in analyze_llm_topology, SpinQuant R1 and AdaScale (64a6e1f, 1958cb9)">
         
         <meta property="og:url" content="https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html">
         <meta property="og:type" content="article">
@@ -53,7 +53,7 @@
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="Release notes">
         
-            <meta name="twitter:description" content="Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…">
+            <meta name="twitter:description" content="Support hybrid (NemotronH) LLM stacks in analyze_llm_topology, SpinQuant R1 and AdaScale (64a6e1f, 1958cb9)">
         
         
         
@@ -61,7 +61,7 @@
             <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Model Efficiency Toolkit", "item": "https://qualcomm.github.io/aimet-pages/releases/latest/"}, {"@type": "ListItem", "position": 2, "name": "Release notes", "item": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}]}</script>
         
         
-            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Release notes", "author": {"@type": "Person", "name": "Qualcomm Technologies, Inc. and/or its subsidiaries"}, "publisher": {"@type": "Organization", "name": "AI Model Efficiency Toolkit"}, "description": "Add MXFP4 and NVFP4 support: float4e2m1 (FP4) qtype, MXFP4 blockwise encodings, and set_mxfp4_int8_for_params / set_nvfp4_int8_for_params to produce MXFP4-INT8…", "url": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html", "mainEntityOfPage": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}</script>
+            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Release notes", "author": {"@type": "Person", "name": "Qualcomm Technologies, Inc. and/or its subsidiaries"}, "publisher": {"@type": "Organization", "name": "AI Model Efficiency Toolkit"}, "description": "Support hybrid (NemotronH) LLM stacks in analyze_llm_topology, SpinQuant R1 and AdaScale (64a6e1f, 1958cb9)", "url": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html", "mainEntityOfPage": "https://qualcomm.github.io/aimet-pages/releases/latest/release_notes.html"}</script>
         
         
     
@@ -151,7 +151,7 @@
                     
                         <a href="versions.html"
                            class="text-xs text-lumina-text-muted hover:text-lumina-accent no-underline"
-                           title="See other versions">v2.46.0</a>
+                           title="See other versions">v2.47.0</a>
                     
                 </span>
             
@@ -324,7 +324,7 @@
 <li class="toctree-l2"><a class="reference internal" href="get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /><circle cx="18" cy="19" r="3" /><circle cx="6" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="guide/prepare_model.html">1. Prepare the model</a></li>
 <li class="toctree-l2"><a class="reference internal" href="guide/calibrate.html">2. Calibrate and evaluate</a></li>
 <li class="toctree-l2"><a class="reference internal" href="guide/baseline.html">3. Find a baseline precision</a></li>
@@ -420,7 +420,7 @@
 </ul>
 </li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 <li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
@@ -449,7 +449,7 @@
                 <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
             </svg>
         Lumina</a>
-        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+        <span class="lumina-sidebar-footer-version">v2.25.2</span>
     </div>
 
 
@@ -501,7 +501,7 @@
 <li class="toctree-l2"><a class="reference internal" href="get_started/essentials.html">Quantization essentials</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
+<li class="toctree-l1"><a class="reference internal" href="guide/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /><circle cx="18" cy="19" r="3" /><circle cx="6" cy="5" r="3" /></svg>Guide: Non-GenAI models</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="guide/prepare_model.html">1. Prepare the model</a></li>
 <li class="toctree-l2"><a class="reference internal" href="guide/calibrate.html">2. Calibrate and evaluate</a></li>
 <li class="toctree-l2"><a class="reference internal" href="guide/baseline.html">3. Find a baseline precision</a></li>
@@ -597,7 +597,7 @@
 </ul>
 </li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>Release notes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glossary.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>Glossary</a></li>
 <li class="toctree-l1"><a class="reference internal" href="external/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lumina-sidebar-icon" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>External resources</a><ul>
 <li class="toctree-l2"><a class="reference external" href="http://www.qualcomm.com/developer/artificial-intelligence#overview">Qualcomm AI Stack</a></li>
 <li class="toctree-l2"><a class="reference external" href="https://github.com/qualcomm/ai-hub-models/">Qualcomm Hub Models</a></li>
@@ -626,7 +626,7 @@
                 <path d="M16 10L24 27H16" fill="currentColor" opacity="0.3" />
             </svg>
         Lumina</a>
-        <span class="lumina-sidebar-footer-version">v2.25.0</span>
+        <span class="lumina-sidebar-footer-version">v2.25.2</span>
     </div>
 
 
@@ -687,83 +687,84 @@
                     <nav aria-label="Page outline">
                         <ul>
 <li><a class="reference internal" href="#">Release notes</a><ul>
-<li><a class="reference internal" href="#id1">2.<wbr>46.<wbr>0</a></li>
-<li><a class="reference internal" href="#id3">2.<wbr>45.<wbr>0</a></li>
-<li><a class="reference internal" href="#id4">2.<wbr>44.<wbr>0</a></li>
-<li><a class="reference internal" href="#id6">2.<wbr>43.<wbr>0</a></li>
-<li><a class="reference internal" href="#id8">2.<wbr>42.<wbr>0</a></li>
-<li><a class="reference internal" href="#id9">2.<wbr>41.<wbr>0</a></li>
-<li><a class="reference internal" href="#id11">2.<wbr>40.<wbr>0</a></li>
-<li><a class="reference internal" href="#id13">2.<wbr>39.<wbr>0</a></li>
-<li><a class="reference internal" href="#id14">2.<wbr>38.<wbr>0</a></li>
-<li><a class="reference internal" href="#id16">2.<wbr>37.<wbr>0</a></li>
-<li><a class="reference internal" href="#id18">2.<wbr>36.<wbr>0</a></li>
-<li><a class="reference internal" href="#id21">2.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id22">2.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id24">2.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id27">2.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id28">2.<wbr>32.<wbr>1</a></li>
-<li><a class="reference internal" href="#id29">2.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id30">2.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id31">2.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id32">2.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id34">2.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id35">2.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id38">2.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>1</a></li>
-<li><a class="reference internal" href="#id43">2.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id44">2.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id45">2.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id47">2.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id48">2.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id49">2.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id53">2.<wbr>19.<wbr>0</a></li>
-<li><a class="reference internal" href="#id54">2.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id55">2.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id56">2.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id57">2.<wbr>15.<wbr>0</a></li>
-<li><a class="reference internal" href="#id59">2.<wbr>14.<wbr>0</a></li>
-<li><a class="reference internal" href="#id61">2.<wbr>13.<wbr>0</a></li>
-<li><a class="reference internal" href="#id62">2.<wbr>12.<wbr>0</a></li>
-<li><a class="reference internal" href="#id63">2.<wbr>11.<wbr>0</a></li>
-<li><a class="reference internal" href="#id65">2.<wbr>10.<wbr>0</a></li>
-<li><a class="reference internal" href="#id66">2.<wbr>9.<wbr>0</a></li>
-<li><a class="reference internal" href="#id68">2.<wbr>8.<wbr>0</a></li>
-<li><a class="reference internal" href="#id72">2.<wbr>7.<wbr>0</a></li>
-<li><a class="reference internal" href="#id73">2.<wbr>6.<wbr>0</a></li>
-<li><a class="reference internal" href="#id74">2.<wbr>5.<wbr>0</a></li>
-<li><a class="reference internal" href="#id75">2.<wbr>4.<wbr>0</a></li>
-<li><a class="reference internal" href="#id76">2.<wbr>3.<wbr>0</a></li>
-<li><a class="reference internal" href="#id77">2.<wbr>2.<wbr>0</a></li>
-<li><a class="reference internal" href="#id78">2.<wbr>1.<wbr>0</a></li>
-<li><a class="reference internal" href="#id79">2.<wbr>0.<wbr>0</a></li>
-<li><a class="reference internal" href="#id80">1.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id81">1.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id82">1.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id83">1.<wbr>33.<wbr>5</a></li>
-<li><a class="reference internal" href="#id84">1.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id85">1.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id86">1.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id87">1.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id88">1.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id89">1.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id90">1.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id91">1.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id92">1.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id93">1.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id94">1.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id95">1.<wbr>22.<wbr>2</a></li>
-<li><a class="reference internal" href="#id96">1.<wbr>22.<wbr>1</a></li>
-<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id98">1.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id99">1.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id100">1.<wbr>19.<wbr>1</a></li>
-<li><a class="reference internal" href="#id101">1.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id102">1.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id103">1.<wbr>16.<wbr>2</a></li>
-<li><a class="reference internal" href="#id104">1.<wbr>16.<wbr>1</a></li>
-<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id106">1.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id1">2.<wbr>47.<wbr>0</a></li>
+<li><a class="reference internal" href="#id2">2.<wbr>46.<wbr>0</a></li>
+<li><a class="reference internal" href="#id4">2.<wbr>45.<wbr>0</a></li>
+<li><a class="reference internal" href="#id5">2.<wbr>44.<wbr>0</a></li>
+<li><a class="reference internal" href="#id8">2.<wbr>43.<wbr>0</a></li>
+<li><a class="reference internal" href="#id10">2.<wbr>42.<wbr>0</a></li>
+<li><a class="reference internal" href="#id11">2.<wbr>41.<wbr>0</a></li>
+<li><a class="reference internal" href="#id13">2.<wbr>40.<wbr>0</a></li>
+<li><a class="reference internal" href="#id15">2.<wbr>39.<wbr>0</a></li>
+<li><a class="reference internal" href="#id16">2.<wbr>38.<wbr>0</a></li>
+<li><a class="reference internal" href="#id18">2.<wbr>37.<wbr>0</a></li>
+<li><a class="reference internal" href="#id20">2.<wbr>36.<wbr>0</a></li>
+<li><a class="reference internal" href="#id23">2.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id24">2.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id26">2.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id29">2.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id30">2.<wbr>32.<wbr>1</a></li>
+<li><a class="reference internal" href="#id31">2.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id32">2.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id33">2.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id34">2.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id36">2.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id37">2.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id40">2.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id42">2.<wbr>25.<wbr>1</a></li>
+<li><a class="reference internal" href="#id45">2.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id46">2.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id47">2.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id49">2.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id50">2.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id51">2.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id55">2.<wbr>19.<wbr>0</a></li>
+<li><a class="reference internal" href="#id56">2.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id57">2.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id58">2.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id59">2.<wbr>15.<wbr>0</a></li>
+<li><a class="reference internal" href="#id61">2.<wbr>14.<wbr>0</a></li>
+<li><a class="reference internal" href="#id63">2.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id64">2.<wbr>12.<wbr>0</a></li>
+<li><a class="reference internal" href="#id65">2.<wbr>11.<wbr>0</a></li>
+<li><a class="reference internal" href="#id67">2.<wbr>10.<wbr>0</a></li>
+<li><a class="reference internal" href="#id68">2.<wbr>9.<wbr>0</a></li>
+<li><a class="reference internal" href="#id70">2.<wbr>8.<wbr>0</a></li>
+<li><a class="reference internal" href="#id74">2.<wbr>7.<wbr>0</a></li>
+<li><a class="reference internal" href="#id75">2.<wbr>6.<wbr>0</a></li>
+<li><a class="reference internal" href="#id76">2.<wbr>5.<wbr>0</a></li>
+<li><a class="reference internal" href="#id77">2.<wbr>4.<wbr>0</a></li>
+<li><a class="reference internal" href="#id78">2.<wbr>3.<wbr>0</a></li>
+<li><a class="reference internal" href="#id79">2.<wbr>2.<wbr>0</a></li>
+<li><a class="reference internal" href="#id80">2.<wbr>1.<wbr>0</a></li>
+<li><a class="reference internal" href="#id81">2.<wbr>0.<wbr>0</a></li>
+<li><a class="reference internal" href="#id82">1.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id83">1.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id84">1.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id85">1.<wbr>33.<wbr>5</a></li>
+<li><a class="reference internal" href="#id86">1.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id87">1.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id88">1.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id89">1.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id90">1.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id91">1.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id92">1.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id93">1.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id94">1.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id95">1.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id96">1.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>2</a></li>
+<li><a class="reference internal" href="#id98">1.<wbr>22.<wbr>1</a></li>
+<li><a class="reference internal" href="#id99">1.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id100">1.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id101">1.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id102">1.<wbr>19.<wbr>1</a></li>
+<li><a class="reference internal" href="#id103">1.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id104">1.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>2</a></li>
+<li><a class="reference internal" href="#id106">1.<wbr>16.<wbr>1</a></li>
+<li><a class="reference internal" href="#id107">1.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id108">1.<wbr>13.<wbr>0</a></li>
 </ul>
 </li>
 </ul>
@@ -780,7 +781,59 @@
     <section id="release-notes">
 <span id="rn-index"></span><h1 id="lumina-search-release-notes">Release notes<a class="headerlink" href="#release-notes" title="Link to this heading">¶</a></h1>
 <section id="id1">
-<h2 id="lumina-search-id1">2.46.0<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+<h2 id="lumina-search-id1">2.47.0<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><dl class="simple">
+<dt>New Features</dt><dd><ul>
+<li><dl class="simple">
+<dt>ONNX</dt><dd><ul>
+<li><p>Support hybrid (NemotronH) LLM stacks in <code class="docutils literal notranslate"><span class="pre">analyze_llm_topology</span></code>, SpinQuant R1 and AdaScale (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/64a6e1f85927eaea66fb6c8b543884534fc25d3b">64a6e1f</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/1958cb90f6b12935a008b0843990bbb5f1736361">1958cb9</a>)</p></li>
+<li><p>Support SpinQuant R1 on mixture-of-experts models that run each expert under an <code class="docutils literal notranslate"><span class="pre">If</span></code> node (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/d93a1beaf34eaeb95f93c4193c93098a5a1422a5">d93a1be</a>)</p></li>
+<li><p>Support <code class="docutils literal notranslate"><span class="pre">SequentialMse</span></code> on mixture-of-experts models that run each expert under an <code class="docutils literal notranslate"><span class="pre">If</span></code> node, optimizing weights inside <code class="docutils literal notranslate"><span class="pre">If</span></code> branches (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/46211e1ffa32c079c73b33d4d27180d48dd8d0f0">46211e1</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Torch</dt><dd><ul>
+<li><p>Support NemotronH in SpinQuant R1 and AdaScale, and add a size-140 Hadamard matrix so hidden sizes such as 4480 can be rotated (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/144601f3f1f09dca18fbd6004b1e6b00f0c30a9d">144601f</a>, <a class="reference external" href="https://github.com/qualcomm/aimet/commit/8a2fb8a4a15b9214b556acd48087a25a9af21dde">8a2fb8a</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Bug fixes and Improvements</dt><dd><ul>
+<li><dl class="simple">
+<dt>ONNX</dt><dd><ul>
+<li><p>Respect disabled weight quantizers in AdaScale (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/dd2ad1355500285ea5708d30b7c1f47a86b04d5c">dd2ad13</a>)</p></li>
+<li><p>Compute parameter encodings from a real input sample in SeqMSE and AdaScale, so models with structured inputs (e.g. vision models) no longer need a manual pre-computation step (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/0fcf32e5fe277d4702b35f29f2c72586368e54fe">0fcf32e</a>)</p></li>
+<li><p>Drop the <code class="docutils literal notranslate"><span class="pre">onnxruntime-qnn</span></code> dependency from the <code class="docutils literal notranslate"><span class="pre">win_arm64</span></code> wheel (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/fddc122fefe5f850b1f4e75b9bd5030e81855c39">fddc122</a>)</p></li>
+<li><p>Export back-to-back QDQ for <code class="docutils literal notranslate"><span class="pre">Concat</span></code> inputs to signal requantization (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/9b232ad95fafdd032b0139c0585a9bb84c005de5">9b232ad</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Torch</dt><dd><ul>
+<li><p>Cap <code class="docutils literal notranslate"><span class="pre">torch</span></code> below 2.16 in <code class="docutils literal notranslate"><span class="pre">aimet-torch</span></code> dependencies (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/fe65de0b7738dda61f8dd19a3c9c9195c4739834">fe65de0</a>)</p></li>
+<li><p>Fix OmniQuant bias scaling when restoring metadata (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/7b2ed64963d37cac581fee9df37453bd44b6185d">7b2ed64</a>)</p></li>
+<li><p>Fix per-module sample counts in grouped GPTVQ sampling (<a class="reference external" href="https://github.com/qualcomm/aimet/commit/040ab3c2a8741d39c0652e78a3079ad59598402a">040ab3c</a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</section>
+<section id="id2">
+<h2 id="lumina-search-id2">2.46.0<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -838,8 +891,8 @@
 </li>
 </ul>
 </section>
-<section id="id3">
-<h2 id="lumina-search-id3">2.45.0<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+<section id="id4">
+<h2 id="lumina-search-id4">2.45.0<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -922,8 +975,8 @@
 </li>
 </ul>
 </section>
-<section id="id4">
-<h2 id="lumina-search-id4">2.44.0<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+<section id="id5">
+<h2 id="lumina-search-id5">2.44.0<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1004,8 +1057,8 @@
 </li>
 </ul>
 </section>
-<section id="id6">
-<h2 id="lumina-search-id6">2.43.0<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
+<section id="id8">
+<h2 id="lumina-search-id8">2.43.0<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1058,8 +1111,8 @@
 </li>
 </ul>
 </section>
-<section id="id8">
-<h2 id="lumina-search-id8">2.42.0<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
+<section id="id10">
+<h2 id="lumina-search-id10">2.42.0<a class="headerlink" href="#id10" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1153,8 +1206,8 @@
 </li>
 </ul>
 </section>
-<section id="id9">
-<h2 id="lumina-search-id9">2.41.0<a class="headerlink" href="#id9" title="Link to this heading">¶</a></h2>
+<section id="id11">
+<h2 id="lumina-search-id11">2.41.0<a class="headerlink" href="#id11" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1189,8 +1242,8 @@
 </li>
 </ul>
 </section>
-<section id="id11">
-<h2 id="lumina-search-id11">2.40.0<a class="headerlink" href="#id11" title="Link to this heading">¶</a></h2>
+<section id="id13">
+<h2 id="lumina-search-id13">2.40.0<a class="headerlink" href="#id13" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1251,8 +1304,8 @@
 </li>
 </ul>
 </section>
-<section id="id13">
-<h2 id="lumina-search-id13">2.39.0<a class="headerlink" href="#id13" title="Link to this heading">¶</a></h2>
+<section id="id15">
+<h2 id="lumina-search-id15">2.39.0<a class="headerlink" href="#id15" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1311,8 +1364,8 @@
 </li>
 </ul>
 </section>
-<section id="id14">
-<h2 id="lumina-search-id14">2.38.0<a class="headerlink" href="#id14" title="Link to this heading">¶</a></h2>
+<section id="id16">
+<h2 id="lumina-search-id16">2.38.0<a class="headerlink" href="#id16" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1378,8 +1431,8 @@
 </li>
 </ul>
 </section>
-<section id="id16">
-<h2 id="lumina-search-id16">2.37.0<a class="headerlink" href="#id16" title="Link to this heading">¶</a></h2>
+<section id="id18">
+<h2 id="lumina-search-id18">2.37.0<a class="headerlink" href="#id18" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1434,8 +1487,8 @@
 </li>
 </ul>
 </section>
-<section id="id18">
-<h2 id="lumina-search-id18">2.36.0<a class="headerlink" href="#id18" title="Link to this heading">¶</a></h2>
+<section id="id20">
+<h2 id="lumina-search-id20">2.36.0<a class="headerlink" href="#id20" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1501,8 +1554,8 @@
 </li>
 </ul>
 </section>
-<section id="id21">
-<h2 id="lumina-search-id21">2.35.1<a class="headerlink" href="#id21" title="Link to this heading">¶</a></h2>
+<section id="id23">
+<h2 id="lumina-search-id23">2.35.1<a class="headerlink" href="#id23" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1519,8 +1572,8 @@
 </li>
 </ul>
 </section>
-<section id="id22">
-<h2 id="lumina-search-id22">2.35.0<a class="headerlink" href="#id22" title="Link to this heading">¶</a></h2>
+<section id="id24">
+<h2 id="lumina-search-id24">2.35.0<a class="headerlink" href="#id24" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1560,8 +1613,8 @@
 </li>
 </ul>
 </section>
-<section id="id24">
-<h2 id="lumina-search-id24">2.34.0<a class="headerlink" href="#id24" title="Link to this heading">¶</a></h2>
+<section id="id26">
+<h2 id="lumina-search-id26">2.34.0<a class="headerlink" href="#id26" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1613,8 +1666,8 @@
 </li>
 </ul>
 </section>
-<section id="id27">
-<h2 id="lumina-search-id27">2.33.0<a class="headerlink" href="#id27" title="Link to this heading">¶</a></h2>
+<section id="id29">
+<h2 id="lumina-search-id29">2.33.0<a class="headerlink" href="#id29" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1669,8 +1722,8 @@
 </li>
 </ul>
 </section>
-<section id="id28">
-<h2 id="lumina-search-id28">2.32.1<a class="headerlink" href="#id28" title="Link to this heading">¶</a></h2>
+<section id="id30">
+<h2 id="lumina-search-id30">2.32.1<a class="headerlink" href="#id30" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1687,8 +1740,8 @@
 </li>
 </ul>
 </section>
-<section id="id29">
-<h2 id="lumina-search-id29">2.32.0<a class="headerlink" href="#id29" title="Link to this heading">¶</a></h2>
+<section id="id31">
+<h2 id="lumina-search-id31">2.32.0<a class="headerlink" href="#id31" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1719,8 +1772,8 @@
 </li>
 </ul>
 </section>
-<section id="id30">
-<h2 id="lumina-search-id30">2.31.0<a class="headerlink" href="#id30" title="Link to this heading">¶</a></h2>
+<section id="id32">
+<h2 id="lumina-search-id32">2.31.0<a class="headerlink" href="#id32" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1794,8 +1847,8 @@
 </li>
 </ul>
 </section>
-<section id="id31">
-<h2 id="lumina-search-id31">2.30.0<a class="headerlink" href="#id31" title="Link to this heading">¶</a></h2>
+<section id="id33">
+<h2 id="lumina-search-id33">2.30.0<a class="headerlink" href="#id33" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1849,8 +1902,8 @@
 </li>
 </ul>
 </section>
-<section id="id32">
-<h2 id="lumina-search-id32">2.29.0<a class="headerlink" href="#id32" title="Link to this heading">¶</a></h2>
+<section id="id34">
+<h2 id="lumina-search-id34">2.29.0<a class="headerlink" href="#id34" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1908,8 +1961,8 @@
 </li>
 </ul>
 </section>
-<section id="id34">
-<h2 id="lumina-search-id34">2.28.0<a class="headerlink" href="#id34" title="Link to this heading">¶</a></h2>
+<section id="id36">
+<h2 id="lumina-search-id36">2.28.0<a class="headerlink" href="#id36" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -1953,8 +2006,8 @@
 </li>
 </ul>
 </section>
-<section id="id35">
-<h2 id="lumina-search-id35">2.27.0<a class="headerlink" href="#id35" title="Link to this heading">¶</a></h2>
+<section id="id37">
+<h2 id="lumina-search-id37">2.27.0<a class="headerlink" href="#id37" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -1990,8 +2043,8 @@
 </li>
 </ul>
 </section>
-<section id="id38">
-<h2 id="lumina-search-id38">2.26.0<a class="headerlink" href="#id38" title="Link to this heading">¶</a></h2>
+<section id="id40">
+<h2 id="lumina-search-id40">2.26.0<a class="headerlink" href="#id40" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2048,8 +2101,8 @@
 </li>
 </ul>
 </section>
-<section id="id40">
-<h2 id="lumina-search-id40">2.25.1<a class="headerlink" href="#id40" title="Link to this heading">¶</a></h2>
+<section id="id42">
+<h2 id="lumina-search-id42">2.25.1<a class="headerlink" href="#id42" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2073,8 +2126,8 @@
 </li>
 </ul>
 </section>
-<section id="id43">
-<h2 id="lumina-search-id43">2.25.0<a class="headerlink" href="#id43" title="Link to this heading">¶</a></h2>
+<section id="id45">
+<h2 id="lumina-search-id45">2.25.0<a class="headerlink" href="#id45" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2108,8 +2161,8 @@
 </li>
 </ul>
 </section>
-<section id="id44">
-<h2 id="lumina-search-id44">2.24.0<a class="headerlink" href="#id44" title="Link to this heading">¶</a></h2>
+<section id="id46">
+<h2 id="lumina-search-id46">2.24.0<a class="headerlink" href="#id46" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2147,8 +2200,8 @@
 </li>
 </ul>
 </section>
-<section id="id45">
-<h2 id="lumina-search-id45">2.23.0<a class="headerlink" href="#id45" title="Link to this heading">¶</a></h2>
+<section id="id47">
+<h2 id="lumina-search-id47">2.23.0<a class="headerlink" href="#id47" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2182,8 +2235,8 @@
 </li>
 </ul>
 </section>
-<section id="id47">
-<h2 id="lumina-search-id47">2.22.0<a class="headerlink" href="#id47" title="Link to this heading">¶</a></h2>
+<section id="id49">
+<h2 id="lumina-search-id49">2.22.0<a class="headerlink" href="#id49" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2210,8 +2263,8 @@
 </li>
 </ul>
 </section>
-<section id="id48">
-<h2 id="lumina-search-id48">2.21.0<a class="headerlink" href="#id48" title="Link to this heading">¶</a></h2>
+<section id="id50">
+<h2 id="lumina-search-id50">2.21.0<a class="headerlink" href="#id50" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2239,8 +2292,8 @@
 </li>
 </ul>
 </section>
-<section id="id49">
-<h2 id="lumina-search-id49">2.20.0<a class="headerlink" href="#id49" title="Link to this heading">¶</a></h2>
+<section id="id51">
+<h2 id="lumina-search-id51">2.20.0<a class="headerlink" href="#id51" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2290,8 +2343,8 @@
 </li>
 </ul>
 </section>
-<section id="id53">
-<h2 id="lumina-search-id53">2.19.0<a class="headerlink" href="#id53" title="Link to this heading">¶</a></h2>
+<section id="id55">
+<h2 id="lumina-search-id55">2.19.0<a class="headerlink" href="#id55" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>New Features</p></li>
 <li><dl class="simple">
@@ -2329,8 +2382,8 @@
 </li>
 </ul>
 </section>
-<section id="id54">
-<h2 id="lumina-search-id54">2.18.0<a class="headerlink" href="#id54" title="Link to this heading">¶</a></h2>
+<section id="id56">
+<h2 id="lumina-search-id56">2.18.0<a class="headerlink" href="#id56" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2376,8 +2429,8 @@
 </li>
 </ul>
 </section>
-<section id="id55">
-<h2 id="lumina-search-id55">2.17.0<a class="headerlink" href="#id55" title="Link to this heading">¶</a></h2>
+<section id="id57">
+<h2 id="lumina-search-id57">2.17.0<a class="headerlink" href="#id57" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2416,8 +2469,8 @@
 </li>
 </ul>
 </section>
-<section id="id56">
-<h2 id="lumina-search-id56">2.16.0<a class="headerlink" href="#id56" title="Link to this heading">¶</a></h2>
+<section id="id58">
+<h2 id="lumina-search-id58">2.16.0<a class="headerlink" href="#id58" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2461,8 +2514,8 @@
 </li>
 </ul>
 </section>
-<section id="id57">
-<h2 id="lumina-search-id57">2.15.0<a class="headerlink" href="#id57" title="Link to this heading">¶</a></h2>
+<section id="id59">
+<h2 id="lumina-search-id59">2.15.0<a class="headerlink" href="#id59" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2502,8 +2555,8 @@
 </li>
 </ul>
 </section>
-<section id="id59">
-<h2 id="lumina-search-id59">2.14.0<a class="headerlink" href="#id59" title="Link to this heading">¶</a></h2>
+<section id="id61">
+<h2 id="lumina-search-id61">2.14.0<a class="headerlink" href="#id61" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2559,8 +2612,8 @@
 </li>
 </ul>
 </section>
-<section id="id61">
-<h2 id="lumina-search-id61">2.13.0<a class="headerlink" href="#id61" title="Link to this heading">¶</a></h2>
+<section id="id63">
+<h2 id="lumina-search-id63">2.13.0<a class="headerlink" href="#id63" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2601,8 +2654,8 @@
 </li>
 </ul>
 </section>
-<section id="id62">
-<h2 id="lumina-search-id62">2.12.0<a class="headerlink" href="#id62" title="Link to this heading">¶</a></h2>
+<section id="id64">
+<h2 id="lumina-search-id64">2.12.0<a class="headerlink" href="#id64" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug fixes and Improvements</dt><dd><ul>
@@ -2647,8 +2700,8 @@
 </li>
 </ul>
 </section>
-<section id="id63">
-<h2 id="lumina-search-id63">2.11.0<a class="headerlink" href="#id63" title="Link to this heading">¶</a></h2>
+<section id="id65">
+<h2 id="lumina-search-id65">2.11.0<a class="headerlink" href="#id65" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2731,8 +2784,8 @@
 </li>
 </ul>
 </section>
-<section id="id65">
-<h2 id="lumina-search-id65">2.10.0<a class="headerlink" href="#id65" title="Link to this heading">¶</a></h2>
+<section id="id67">
+<h2 id="lumina-search-id67">2.10.0<a class="headerlink" href="#id67" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Feature</dt><dd><ul>
@@ -2788,8 +2841,8 @@
 </li>
 </ul>
 </section>
-<section id="id66">
-<h2 id="lumina-search-id66">2.9.0<a class="headerlink" href="#id66" title="Link to this heading">¶</a></h2>
+<section id="id68">
+<h2 id="lumina-search-id68">2.9.0<a class="headerlink" href="#id68" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Bug Fixes and Improvements</dt><dd><ul>
@@ -2830,8 +2883,8 @@
 </li>
 </ul>
 </section>
-<section id="id68">
-<h2 id="lumina-search-id68">2.8.0<a class="headerlink" href="#id68" title="Link to this heading">¶</a></h2>
+<section id="id70">
+<h2 id="lumina-search-id70">2.8.0<a class="headerlink" href="#id70" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2898,8 +2951,8 @@
 </li>
 </ul>
 </section>
-<section id="id72">
-<h2 id="lumina-search-id72">2.7.0<a class="headerlink" href="#id72" title="Link to this heading">¶</a></h2>
+<section id="id74">
+<h2 id="lumina-search-id74">2.7.0<a class="headerlink" href="#id74" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -2941,8 +2994,8 @@
 </li>
 </ul>
 </section>
-<section id="id73">
-<h2 id="lumina-search-id73">2.6.0<a class="headerlink" href="#id73" title="Link to this heading">¶</a></h2>
+<section id="id75">
+<h2 id="lumina-search-id75">2.6.0<a class="headerlink" href="#id75" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3008,8 +3061,8 @@
 </li>
 </ul>
 </section>
-<section id="id74">
-<h2 id="lumina-search-id74">2.5.0<a class="headerlink" href="#id74" title="Link to this heading">¶</a></h2>
+<section id="id76">
+<h2 id="lumina-search-id76">2.5.0<a class="headerlink" href="#id76" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3057,8 +3110,8 @@
 </li>
 </ul>
 </section>
-<section id="id75">
-<h2 id="lumina-search-id75">2.4.0<a class="headerlink" href="#id75" title="Link to this heading">¶</a></h2>
+<section id="id77">
+<h2 id="lumina-search-id77">2.4.0<a class="headerlink" href="#id77" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3106,8 +3159,8 @@
 </li>
 </ul>
 </section>
-<section id="id76">
-<h2 id="lumina-search-id76">2.3.0<a class="headerlink" href="#id76" title="Link to this heading">¶</a></h2>
+<section id="id78">
+<h2 id="lumina-search-id78">2.3.0<a class="headerlink" href="#id78" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3139,8 +3192,8 @@
 </li>
 </ul>
 </section>
-<section id="id77">
-<h2 id="lumina-search-id77">2.2.0<a class="headerlink" href="#id77" title="Link to this heading">¶</a></h2>
+<section id="id79">
+<h2 id="lumina-search-id79">2.2.0<a class="headerlink" href="#id79" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3185,8 +3238,8 @@
 </li>
 </ul>
 </section>
-<section id="id78">
-<h2 id="lumina-search-id78">2.1.0<a class="headerlink" href="#id78" title="Link to this heading">¶</a></h2>
+<section id="id80">
+<h2 id="lumina-search-id80">2.1.0<a class="headerlink" href="#id80" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3225,8 +3278,8 @@
 </li>
 </ul>
 </section>
-<section id="id79">
-<h2 id="lumina-search-id79">2.0.0<a class="headerlink" href="#id79" title="Link to this heading">¶</a></h2>
+<section id="id81">
+<h2 id="lumina-search-id81">2.0.0<a class="headerlink" href="#id81" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>New Features</dt><dd><ul>
@@ -3288,8 +3341,8 @@
 </li>
 </ul>
 </section>
-<section id="id80">
-<h2 id="lumina-search-id80">1.35.1<a class="headerlink" href="#id80" title="Link to this heading">¶</a></h2>
+<section id="id82">
+<h2 id="lumina-search-id82">1.35.1<a class="headerlink" href="#id82" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3300,8 +3353,8 @@
 </li>
 </ul>
 </section>
-<section id="id81">
-<h2 id="lumina-search-id81">1.35.0<a class="headerlink" href="#id81" title="Link to this heading">¶</a></h2>
+<section id="id83">
+<h2 id="lumina-search-id83">1.35.0<a class="headerlink" href="#id83" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3326,8 +3379,8 @@
 </li>
 </ul>
 </section>
-<section id="id82">
-<h2 id="lumina-search-id82">1.34.0<a class="headerlink" href="#id82" title="Link to this heading">¶</a></h2>
+<section id="id84">
+<h2 id="lumina-search-id84">1.34.0<a class="headerlink" href="#id84" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3354,8 +3407,8 @@
 </li>
 </ul>
 </section>
-<section id="id83">
-<h2 id="lumina-search-id83">1.33.5<a class="headerlink" href="#id83" title="Link to this heading">¶</a></h2>
+<section id="id85">
+<h2 id="lumina-search-id85">1.33.5<a class="headerlink" href="#id85" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3367,8 +3420,8 @@
 </li>
 </ul>
 </section>
-<section id="id84">
-<h2 id="lumina-search-id84">1.33.0<a class="headerlink" href="#id84" title="Link to this heading">¶</a></h2>
+<section id="id86">
+<h2 id="lumina-search-id86">1.33.0<a class="headerlink" href="#id86" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3385,8 +3438,8 @@ QuantSim V2.</p></li>
 </li>
 </ul>
 </section>
-<section id="id85">
-<h2 id="lumina-search-id85">1.32.0<a class="headerlink" href="#id85" title="Link to this heading">¶</a></h2>
+<section id="id87">
+<h2 id="lumina-search-id87">1.32.0<a class="headerlink" href="#id87" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3414,8 +3467,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id86">
-<h2 id="lumina-search-id86">1.31.0<a class="headerlink" href="#id86" title="Link to this heading">¶</a></h2>
+<section id="id88">
+<h2 id="lumina-search-id88">1.31.0<a class="headerlink" href="#id88" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>ONNX</dt><dd><ul>
@@ -3437,8 +3490,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id87">
-<h2 id="lumina-search-id87">1.30.0<a class="headerlink" href="#id87" title="Link to this heading">¶</a></h2>
+<section id="id89">
+<h2 id="lumina-search-id89">1.30.0<a class="headerlink" href="#id89" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>ONNX</dt><dd><ul>
@@ -3450,8 +3503,8 @@ API.</p></li>
 </li>
 </ul>
 </section>
-<section id="id88">
-<h2 id="lumina-search-id88">1.29.0<a class="headerlink" href="#id88" title="Link to this heading">¶</a></h2>
+<section id="id90">
+<h2 id="lumina-search-id90">1.29.0<a class="headerlink" href="#id90" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3477,8 +3530,8 @@ operators. Currently this option is only supported when using 8bit per-tensor qu
 </li>
 </ul>
 </section>
-<section id="id89">
-<h2 id="lumina-search-id89">1.28.0<a class="headerlink" href="#id89" title="Link to this heading">¶</a></h2>
+<section id="id91">
+<h2 id="lumina-search-id91">1.28.0<a class="headerlink" href="#id91" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3506,8 +3559,8 @@ can be used with current QNN/SNPE tools for debugging accuracy problems.</p></li
 </li>
 </ul>
 </section>
-<section id="id90">
-<h2 id="lumina-search-id90">1.27.0<a class="headerlink" href="#id90" title="Link to this heading">¶</a></h2>
+<section id="id92">
+<h2 id="lumina-search-id92">1.27.0<a class="headerlink" href="#id92" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3547,8 +3600,8 @@ can be used with current QNN/SNPE tools for debugging accuracy problems.</p></li
 </li>
 </ul>
 </section>
-<section id="id91">
-<h2 id="lumina-search-id91">1.26.0<a class="headerlink" href="#id91" title="Link to this heading">¶</a></h2>
+<section id="id93">
+<h2 id="lumina-search-id93">1.26.0<a class="headerlink" href="#id93" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3595,8 +3648,8 @@ their model architectures accordingly.</p></li>
 </li>
 </ul>
 </section>
-<section id="id92">
-<h2 id="lumina-search-id92">1.25.0<a class="headerlink" href="#id92" title="Link to this heading">¶</a></h2>
+<section id="id94">
+<h2 id="lumina-search-id94">1.25.0<a class="headerlink" href="#id94" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Keras</dt><dd><ul>
@@ -3639,8 +3692,8 @@ encodings</p></li>
 </li>
 </ul>
 </section>
-<section id="id93">
-<h2 id="lumina-search-id93">1.24.0<a class="headerlink" href="#id93" title="Link to this heading">¶</a></h2>
+<section id="id95">
+<h2 id="lumina-search-id95">1.24.0<a class="headerlink" href="#id95" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3682,8 +3735,8 @@ single level of subclassing and does not support lambdas.</p></li>
 </li>
 </ul>
 </section>
-<section id="id94">
-<h2 id="lumina-search-id94">1.23.0<a class="headerlink" href="#id94" title="Link to this heading">¶</a></h2>
+<section id="id96">
+<h2 id="lumina-search-id96">1.23.0<a class="headerlink" href="#id96" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3728,8 +3781,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id95">
-<h2 id="lumina-search-id95">1.22.2<a class="headerlink" href="#id95" title="Link to this heading">¶</a></h2>
+<section id="id97">
+<h2 id="lumina-search-id97">1.22.2<a class="headerlink" href="#id97" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Tensorflow</dt><dd><ul>
@@ -3742,8 +3795,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id96">
-<h2 id="lumina-search-id96">1.22.1<a class="headerlink" href="#id96" title="Link to this heading">¶</a></h2>
+<section id="id98">
+<h2 id="lumina-search-id98">1.22.1<a class="headerlink" href="#id98" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3769,8 +3822,8 @@ faster now.</p></li>
 </li>
 </ul>
 </section>
-<section id="id97">
-<h2 id="lumina-search-id97">1.22.0<a class="headerlink" href="#id97" title="Link to this heading">¶</a></h2>
+<section id="id99">
+<h2 id="lumina-search-id99">1.22.0<a class="headerlink" href="#id99" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3782,8 +3835,8 @@ encoder layers)</p></li>
 </li>
 </ul>
 </section>
-<section id="id98">
-<h2 id="lumina-search-id98">1.21.0<a class="headerlink" href="#id98" title="Link to this heading">¶</a></h2>
+<section id="id100">
+<h2 id="lumina-search-id100">1.21.0<a class="headerlink" href="#id100" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3819,8 +3872,8 @@ encoder layers)</p></li>
 </li>
 </ul>
 </section>
-<section id="id99">
-<h2 id="lumina-search-id99">1.20.0<a class="headerlink" href="#id99" title="Link to this heading">¶</a></h2>
+<section id="id101">
+<h2 id="lumina-search-id101">1.20.0<a class="headerlink" href="#id101" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3848,8 +3901,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id100">
-<h2 id="lumina-search-id100">1.19.1<a class="headerlink" href="#id100" title="Link to this heading">¶</a></h2>
+<section id="id102">
+<h2 id="lumina-search-id102">1.19.1<a class="headerlink" href="#id102" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3863,8 +3916,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id101">
-<h2 id="lumina-search-id101">1.18.0<a class="headerlink" href="#id101" title="Link to this heading">¶</a></h2>
+<section id="id103">
+<h2 id="lumina-search-id103">1.18.0<a class="headerlink" href="#id103" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>Common</dt><dd><ul>
@@ -3876,8 +3929,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id102">
-<h2 id="lumina-search-id102">1.17.0<a class="headerlink" href="#id102" title="Link to this heading">¶</a></h2>
+<section id="id104">
+<h2 id="lumina-search-id104">1.17.0<a class="headerlink" href="#id104" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>TensorFlow</dt><dd><ul>
@@ -3895,8 +3948,8 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id103">
-<h2 id="lumina-search-id103">1.16.2<a class="headerlink" href="#id103" title="Link to this heading">¶</a></h2>
+<section id="id105">
+<h2 id="lumina-search-id105">1.16.2<a class="headerlink" href="#id105" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -3908,23 +3961,23 @@ version 1.15</p></li>
 </li>
 </ul>
 </section>
-<section id="id104">
-<h2 id="lumina-search-id104">1.16.1<a class="headerlink" href="#id104" title="Link to this heading">¶</a></h2>
+<section id="id106">
+<h2 id="lumina-search-id106">1.16.1<a class="headerlink" href="#id106" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Added separate packages for CPU and GPU models. This allows users with CPU-only hosts to run AIMET.</p></li>
 <li><p>Added separate packages for PyTorch and TensorFlow. Reduces the number of dependencies that users would need to install.</p></li>
 </ul>
 </section>
-<section id="id105">
-<h2 id="lumina-search-id105">1.16.0<a class="headerlink" href="#id105" title="Link to this heading">¶</a></h2>
+<section id="id107">
+<h2 id="lumina-search-id107">1.16.0<a class="headerlink" href="#id107" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Ported AIMET PyTorch to work with PyTorch ver 1.7.1 with CUDA 11.0</p></li>
 <li><p>AIMET PyTorch and AIMET TensorFlow are now available as separate packages</p></li>
 <li><p>Version of the AIMET PyTorch and AIMET TensorFlow packages for CPU-only machines are now available</p></li>
 </ul>
 </section>
-<section id="id106">
-<h2 id="lumina-search-id106">1.13.0<a class="headerlink" href="#id106" title="Link to this heading">¶</a></h2>
+<section id="id108">
+<h2 id="lumina-search-id108">1.13.0<a class="headerlink" href="#id108" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><dl class="simple">
 <dt>PyTorch</dt><dd><ul>
@@ -4001,83 +4054,84 @@ version 1.15</p></li>
                  x-data="scrollspy()">
                 <ul>
 <li><a class="reference internal" href="#">Release notes</a><ul>
-<li><a class="reference internal" href="#id1">2.<wbr>46.<wbr>0</a></li>
-<li><a class="reference internal" href="#id3">2.<wbr>45.<wbr>0</a></li>
-<li><a class="reference internal" href="#id4">2.<wbr>44.<wbr>0</a></li>
-<li><a class="reference internal" href="#id6">2.<wbr>43.<wbr>0</a></li>
-<li><a class="reference internal" href="#id8">2.<wbr>42.<wbr>0</a></li>
-<li><a class="reference internal" href="#id9">2.<wbr>41.<wbr>0</a></li>
-<li><a class="reference internal" href="#id11">2.<wbr>40.<wbr>0</a></li>
-<li><a class="reference internal" href="#id13">2.<wbr>39.<wbr>0</a></li>
-<li><a class="reference internal" href="#id14">2.<wbr>38.<wbr>0</a></li>
-<li><a class="reference internal" href="#id16">2.<wbr>37.<wbr>0</a></li>
-<li><a class="reference internal" href="#id18">2.<wbr>36.<wbr>0</a></li>
-<li><a class="reference internal" href="#id21">2.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id22">2.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id24">2.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id27">2.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id28">2.<wbr>32.<wbr>1</a></li>
-<li><a class="reference internal" href="#id29">2.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id30">2.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id31">2.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id32">2.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id34">2.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id35">2.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id38">2.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id40">2.<wbr>25.<wbr>1</a></li>
-<li><a class="reference internal" href="#id43">2.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id44">2.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id45">2.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id47">2.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id48">2.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id49">2.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id53">2.<wbr>19.<wbr>0</a></li>
-<li><a class="reference internal" href="#id54">2.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id55">2.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id56">2.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id57">2.<wbr>15.<wbr>0</a></li>
-<li><a class="reference internal" href="#id59">2.<wbr>14.<wbr>0</a></li>
-<li><a class="reference internal" href="#id61">2.<wbr>13.<wbr>0</a></li>
-<li><a class="reference internal" href="#id62">2.<wbr>12.<wbr>0</a></li>
-<li><a class="reference internal" href="#id63">2.<wbr>11.<wbr>0</a></li>
-<li><a class="reference internal" href="#id65">2.<wbr>10.<wbr>0</a></li>
-<li><a class="reference internal" href="#id66">2.<wbr>9.<wbr>0</a></li>
-<li><a class="reference internal" href="#id68">2.<wbr>8.<wbr>0</a></li>
-<li><a class="reference internal" href="#id72">2.<wbr>7.<wbr>0</a></li>
-<li><a class="reference internal" href="#id73">2.<wbr>6.<wbr>0</a></li>
-<li><a class="reference internal" href="#id74">2.<wbr>5.<wbr>0</a></li>
-<li><a class="reference internal" href="#id75">2.<wbr>4.<wbr>0</a></li>
-<li><a class="reference internal" href="#id76">2.<wbr>3.<wbr>0</a></li>
-<li><a class="reference internal" href="#id77">2.<wbr>2.<wbr>0</a></li>
-<li><a class="reference internal" href="#id78">2.<wbr>1.<wbr>0</a></li>
-<li><a class="reference internal" href="#id79">2.<wbr>0.<wbr>0</a></li>
-<li><a class="reference internal" href="#id80">1.<wbr>35.<wbr>1</a></li>
-<li><a class="reference internal" href="#id81">1.<wbr>35.<wbr>0</a></li>
-<li><a class="reference internal" href="#id82">1.<wbr>34.<wbr>0</a></li>
-<li><a class="reference internal" href="#id83">1.<wbr>33.<wbr>5</a></li>
-<li><a class="reference internal" href="#id84">1.<wbr>33.<wbr>0</a></li>
-<li><a class="reference internal" href="#id85">1.<wbr>32.<wbr>0</a></li>
-<li><a class="reference internal" href="#id86">1.<wbr>31.<wbr>0</a></li>
-<li><a class="reference internal" href="#id87">1.<wbr>30.<wbr>0</a></li>
-<li><a class="reference internal" href="#id88">1.<wbr>29.<wbr>0</a></li>
-<li><a class="reference internal" href="#id89">1.<wbr>28.<wbr>0</a></li>
-<li><a class="reference internal" href="#id90">1.<wbr>27.<wbr>0</a></li>
-<li><a class="reference internal" href="#id91">1.<wbr>26.<wbr>0</a></li>
-<li><a class="reference internal" href="#id92">1.<wbr>25.<wbr>0</a></li>
-<li><a class="reference internal" href="#id93">1.<wbr>24.<wbr>0</a></li>
-<li><a class="reference internal" href="#id94">1.<wbr>23.<wbr>0</a></li>
-<li><a class="reference internal" href="#id95">1.<wbr>22.<wbr>2</a></li>
-<li><a class="reference internal" href="#id96">1.<wbr>22.<wbr>1</a></li>
-<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>0</a></li>
-<li><a class="reference internal" href="#id98">1.<wbr>21.<wbr>0</a></li>
-<li><a class="reference internal" href="#id99">1.<wbr>20.<wbr>0</a></li>
-<li><a class="reference internal" href="#id100">1.<wbr>19.<wbr>1</a></li>
-<li><a class="reference internal" href="#id101">1.<wbr>18.<wbr>0</a></li>
-<li><a class="reference internal" href="#id102">1.<wbr>17.<wbr>0</a></li>
-<li><a class="reference internal" href="#id103">1.<wbr>16.<wbr>2</a></li>
-<li><a class="reference internal" href="#id104">1.<wbr>16.<wbr>1</a></li>
-<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>0</a></li>
-<li><a class="reference internal" href="#id106">1.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id1">2.<wbr>47.<wbr>0</a></li>
+<li><a class="reference internal" href="#id2">2.<wbr>46.<wbr>0</a></li>
+<li><a class="reference internal" href="#id4">2.<wbr>45.<wbr>0</a></li>
+<li><a class="reference internal" href="#id5">2.<wbr>44.<wbr>0</a></li>
+<li><a class="reference internal" href="#id8">2.<wbr>43.<wbr>0</a></li>
+<li><a class="reference internal" href="#id10">2.<wbr>42.<wbr>0</a></li>
+<li><a class="reference internal" href="#id11">2.<wbr>41.<wbr>0</a></li>
+<li><a class="reference internal" href="#id13">2.<wbr>40.<wbr>0</a></li>
+<li><a class="reference internal" href="#id15">2.<wbr>39.<wbr>0</a></li>
+<li><a class="reference internal" href="#id16">2.<wbr>38.<wbr>0</a></li>
+<li><a class="reference internal" href="#id18">2.<wbr>37.<wbr>0</a></li>
+<li><a class="reference internal" href="#id20">2.<wbr>36.<wbr>0</a></li>
+<li><a class="reference internal" href="#id23">2.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id24">2.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id26">2.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id29">2.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id30">2.<wbr>32.<wbr>1</a></li>
+<li><a class="reference internal" href="#id31">2.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id32">2.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id33">2.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id34">2.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id36">2.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id37">2.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id40">2.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id42">2.<wbr>25.<wbr>1</a></li>
+<li><a class="reference internal" href="#id45">2.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id46">2.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id47">2.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id49">2.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id50">2.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id51">2.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id55">2.<wbr>19.<wbr>0</a></li>
+<li><a class="reference internal" href="#id56">2.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id57">2.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id58">2.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id59">2.<wbr>15.<wbr>0</a></li>
+<li><a class="reference internal" href="#id61">2.<wbr>14.<wbr>0</a></li>
+<li><a class="reference internal" href="#id63">2.<wbr>13.<wbr>0</a></li>
+<li><a class="reference internal" href="#id64">2.<wbr>12.<wbr>0</a></li>
+<li><a class="reference internal" href="#id65">2.<wbr>11.<wbr>0</a></li>
+<li><a class="reference internal" href="#id67">2.<wbr>10.<wbr>0</a></li>
+<li><a class="reference internal" href="#id68">2.<wbr>9.<wbr>0</a></li>
+<li><a class="reference internal" href="#id70">2.<wbr>8.<wbr>0</a></li>
+<li><a class="reference internal" href="#id74">2.<wbr>7.<wbr>0</a></li>
+<li><a class="reference internal" href="#id75">2.<wbr>6.<wbr>0</a></li>
+<li><a class="reference internal" href="#id76">2.<wbr>5.<wbr>0</a></li>
+<li><a class="reference internal" href="#id77">2.<wbr>4.<wbr>0</a></li>
+<li><a class="reference internal" href="#id78">2.<wbr>3.<wbr>0</a></li>
+<li><a class="reference internal" href="#id79">2.<wbr>2.<wbr>0</a></li>
+<li><a class="reference internal" href="#id80">2.<wbr>1.<wbr>0</a></li>
+<li><a class="reference internal" href="#id81">2.<wbr>0.<wbr>0</a></li>
+<li><a class="reference internal" href="#id82">1.<wbr>35.<wbr>1</a></li>
+<li><a class="reference internal" href="#id83">1.<wbr>35.<wbr>0</a></li>
+<li><a class="reference internal" href="#id84">1.<wbr>34.<wbr>0</a></li>
+<li><a class="reference internal" href="#id85">1.<wbr>33.<wbr>5</a></li>
+<li><a class="reference internal" href="#id86">1.<wbr>33.<wbr>0</a></li>
+<li><a class="reference internal" href="#id87">1.<wbr>32.<wbr>0</a></li>
+<li><a class="reference internal" href="#id88">1.<wbr>31.<wbr>0</a></li>
+<li><a class="reference internal" href="#id89">1.<wbr>30.<wbr>0</a></li>
+<li><a class="reference internal" href="#id90">1.<wbr>29.<wbr>0</a></li>
+<li><a class="reference internal" href="#id91">1.<wbr>28.<wbr>0</a></li>
+<li><a class="reference internal" href="#id92">1.<wbr>27.<wbr>0</a></li>
+<li><a class="reference internal" href="#id93">1.<wbr>26.<wbr>0</a></li>
+<li><a class="reference internal" href="#id94">1.<wbr>25.<wbr>0</a></li>
+<li><a class="reference internal" href="#id95">1.<wbr>24.<wbr>0</a></li>
+<li><a class="reference internal" href="#id96">1.<wbr>23.<wbr>0</a></li>
+<li><a class="reference internal" href="#id97">1.<wbr>22.<wbr>2</a></li>
+<li><a class="reference internal" href="#id98">1.<wbr>22.<wbr>1</a></li>
+<li><a class="reference internal" href="#id99">1.<wbr>22.<wbr>0</a></li>
+<li><a class="reference internal" href="#id100">1.<wbr>21.<wbr>0</a></li>
+<li><a class="reference internal" href="#id101">1.<wbr>20.<wbr>0</a></li>
+<li><a class="reference internal" href="#id102">1.<wbr>19.<wbr>1</a></li>
+<li><a class="reference internal" href="#id103">1.<wbr>18.<wbr>0</a></li>
+<li><a class="reference internal" href="#id104">1.<wbr>17.<wbr>0</a></li>
+<li><a class="reference internal" href="#id105">1.<wbr>16.<wbr>2</a></li>
+<li><a class="reference internal" href="#id106">1.<wbr>16.<wbr>1</a></li>
+<li><a class="reference internal" href="#id107">1.<wbr>16.<wbr>0</a></li>
+<li><a class="reference internal" href="#id108">1.<wbr>13.<wbr>0</a></li>
 </ul>
 </li>
 </ul>
@@ -4190,7 +4244,7 @@ version 1.15</p></li>
                        data-search-result
                        class="flex flex-col gap-1 rounded-lg px-3 py-2.5 no-underline transition-colors focus-visible:outline-2 focus-visible:outline-lumina-accent"
                        :class="[index === selectedIndex ? 'bg-lumina-accent-light text-lumina-accent' : 'hover:bg-lumina-bg-secondary text-lumina-text', result.isHeading ? 'ms-4 border-s border-lumina-border' : 'mt-1']"
-                       @click="rememberQuery()"
+                       @click="rememberQuery(result.url, $event)"
                        @mouseenter="selectedIndex = index"
                        @focus="selectedIndex = index">
                         <template x-if="result.breadcrumb">
